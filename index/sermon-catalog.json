@@ -1,0 +1,2001 @@
+[
+  {
+    "number": 1,
+    "title": "Salvation by Faith",
+    "scripture": "Ephesians 2:8",
+    "scripture_book": "Ephesians",
+    "file": "sermons/001-salvation-by-faith.md",
+    "word_count": 4163,
+    "themes": [
+      "Prevenient Grace",
+      "Justification & Faith"
+    ],
+    "summary": "Wesley teaches that every human blessing is free grace, and that sinners are saved by grace through faith. He defines saving faith as a heartfelt reliance on Christ, describes present salvation from sin, and answers objections that this doctrine undermines holiness.",
+    "occasion": "Preached at St. Mary’s, Oxford, before the University, on June 18, 1738.",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.i.html"
+  },
+  {
+    "number": 2,
+    "title": "The Almost Christian",
+    "scripture": "Acts 26:28",
+    "scripture_book": "Acts",
+    "file": "sermons/002-the-almost-christian.md",
+    "word_count": 3465,
+    "themes": [
+      "New Birth"
+    ],
+    "summary": "On Agrippa’s words, Wesley distinguishes the almost Christian from the altogether Christian. Outward honesty, a form of godliness, and sincerity are not enough; real Christianity is the love of God and neighbour produced by faith.",
+    "occasion": "Preached at St. Mary’s, Oxford, before the University, on July 25, 1741.",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.ii.html"
+  },
+  {
+    "number": 3,
+    "title": "Awake, Thou That Sleepest",
+    "scripture": "Ephesians 5:14",
+    "scripture_book": "Ephesians",
+    "file": "sermons/003-awake-thou-that-sleepest.md",
+    "word_count": 4964,
+    "themes": [
+      "Repentance and Awakening"
+    ],
+    "summary": "Charles Wesley’s university sermon calls sinners asleep in sin to awake, receive light from Christ, and rise from spiritual death. It presses repentance on those living without God and warns against resting in mere outward religion.",
+    "occasion": "Preached on Sunday April 4, 1742, before the University of Oxford, by the Rev. Charles Wesley, M.A. Student of Christ-Church.",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.iii.html"
+  },
+  {
+    "number": 4,
+    "title": "Scriptural Christianity",
+    "scripture": "Ezekiel 33:4; Acts 4:31",
+    "scripture_book": "Ezekiel",
+    "file": "sermons/004-scriptural-christianity.md",
+    "word_count": 6952,
+    "themes": [
+      "Catholic Spirit",
+      "Social Holiness & Stewardship"
+    ],
+    "summary": "Preached at Oxford, this sermon describes scriptural Christianity as the mind of Christ filling believers with the Spirit’s ordinary fruits. Wesley traces that religion from the individual heart, through its spread among others, to its hoped-for covering of the earth.",
+    "occasion": "Preached at St. Mary’s, Oxford, before the University, August 24, 1744.",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.iv.html"
+  },
+  {
+    "number": 5,
+    "title": "Justification by Faith",
+    "scripture": "Romans 4:5",
+    "scripture_book": "Romans",
+    "file": "sermons/005-justification-by-faith.md",
+    "word_count": 5079,
+    "themes": [
+      "Prevenient Grace",
+      "Justification & Faith"
+    ],
+    "summary": "Wesley explains justification as God’s pardon of the ungodly who believe, not a reward for works. He shows what is justified, who is justified, and why faith alone is the appointed condition of that pardon.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.v.html"
+  },
+  {
+    "number": 6,
+    "title": "The Righteousness of Faith",
+    "scripture": "Romans 10:5-8",
+    "scripture_book": "Romans",
+    "file": "sermons/006-the-righteousness-of-faith.md",
+    "word_count": 5024,
+    "themes": [
+      "Justification & Faith"
+    ],
+    "summary": "Comparing the righteousness of the law with the righteousness of faith, Wesley argues that Moses and Christ are not enemies. The righteousness of faith is near, received by believing, and brings life where legal righteousness cannot.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.vi.html"
+  },
+  {
+    "number": 7,
+    "title": "The Way to the Kingdom",
+    "scripture": "Mark 1:15",
+    "scripture_book": "Mark",
+    "file": "sermons/007-the-way-to-the-kingdom.md",
+    "word_count": 4428,
+    "themes": [
+      "Justification & Faith",
+      "Repentance and Awakening"
+    ],
+    "summary": "Wesley defines the kingdom of God as righteousness, peace, and joy in the Holy Ghost. The way into that kingdom is repentance and faith in the gospel.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.vii.html"
+  },
+  {
+    "number": 8,
+    "title": "The First-Fruits of the Spirit",
+    "scripture": "Romans 8:1",
+    "scripture_book": "Romans",
+    "file": "sermons/008-the-first-fruits-of-the-spirit.md",
+    "word_count": 4796,
+    "themes": [
+      "Repentance and Awakening"
+    ],
+    "summary": "Those in Christ Jesus walk after the Spirit and are not under condemnation. Wesley describes the first-fruits of the Spirit in believers and how that walk answers the charge of antinomianism.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.viii.html"
+  },
+  {
+    "number": 9,
+    "title": "The Spirit of Bondage and of Adoption",
+    "scripture": "Romans 8:15",
+    "scripture_book": "Romans",
+    "file": "sermons/009-the-spirit-of-bondage-and-of-adoption.md",
+    "word_count": 5985,
+    "themes": [
+      "Temptation & Spiritual Warfare",
+      "Repentance and Awakening"
+    ],
+    "summary": "Wesley traces three states: the natural man asleep in sin, the awakened sinner under the spirit of bondage, and the child of God who has received the Spirit of adoption.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.ix.html"
+  },
+  {
+    "number": 10,
+    "title": "The Witness of the Spirit, Discourse I",
+    "scripture": "Romans 8:16",
+    "scripture_book": "Romans",
+    "file": "sermons/010-the-witness-of-the-spirit-discourse-i.md",
+    "word_count": 5199,
+    "themes": [
+      "Witness of the Spirit / Assurance"
+    ],
+    "summary": "The first discourse on the witness of the Spirit distinguishes the testimony of our own conscience from the direct witness of God’s Spirit that we are his children, and guards that doctrine against enthusiasm.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.x.html"
+  },
+  {
+    "number": 11,
+    "title": "The Witness of the Spirit, Discourse II",
+    "scripture": "Romans 8:16",
+    "scripture_book": "Romans",
+    "file": "sermons/011-the-witness-of-the-spirit-discourse-ii.md",
+    "word_count": 4775,
+    "themes": [
+      "Witness of the Spirit / Assurance"
+    ],
+    "summary": "The second discourse continues the same doctrine, answering objections and showing how the joint witness of God’s Spirit and our spirit can be distinguished from presumption.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.xi.html"
+  },
+  {
+    "number": 12,
+    "title": "The Witness of Our Own Spirit",
+    "scripture": "2 Corinthians 1:12",
+    "scripture_book": "2 Corinthians",
+    "file": "sermons/012-the-witness-of-our-own-spirit.md",
+    "word_count": 4292,
+    "themes": [
+      "Witness of the Spirit / Assurance"
+    ],
+    "summary": "Wesley explains the testimony of a good conscience toward God as the believer’s inward evidence of sincerity, grounded in Scripture and distinguished from mere natural honesty.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.xii.html"
+  },
+  {
+    "number": 13,
+    "title": "On Sin in Believers",
+    "scripture": "2 Corinthians 5:17",
+    "scripture_book": "2 Corinthians",
+    "file": "sermons/013-on-sin-in-believers.md",
+    "word_count": 5211,
+    "themes": [
+      "Sanctification & Christian Perfection"
+    ],
+    "summary": "Against the claim that believers are wholly free from sin, Wesley argues that sin remains in those who are justified, though it no longer reigns. He supports this from experience, Scripture, and the prayers of the saints.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.xiii.html"
+  },
+  {
+    "number": 14,
+    "title": "The Repentance of Believers",
+    "scripture": "Mark 1:15",
+    "scripture_book": "Mark",
+    "file": "sermons/014-the-repentance-of-believers.md",
+    "word_count": 6134,
+    "themes": [
+      "Sanctification & Christian Perfection",
+      "Repentance and Awakening"
+    ],
+    "summary": "Repentance is not only the gate of religion but a continuing necessity for believers. Wesley describes the repentance that follows justification and the faith that must accompany it.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.xiv.html"
+  },
+  {
+    "number": 15,
+    "title": "The Great Assize",
+    "scripture": "Romans 14:10",
+    "scripture_book": "Romans",
+    "file": "sermons/015-the-great-assize.md",
+    "word_count": 7799,
+    "themes": [
+      "Last Things"
+    ],
+    "summary": "Preached at the Bedford assizes, this sermon sets the earthly court beside the last judgment. Wesley describes the signs preceding Christ’s judgment-seat, the judgment itself, and the everlasting consequences that follow.",
+    "occasion": "Preached at the Assizes held before the Honorable Sir Edward Clive, Knight, one of the Judges of His Majesty’s Court of Common Pleas, in St. Paul’s Church, Bedford, on Friday, March 10, 1758; published at the request of William Cole, Esq., High Sheriff of the county, and others.",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.xv.html"
+  },
+  {
+    "number": 16,
+    "title": "The Means of Grace",
+    "scripture": "Malachi 3:7",
+    "scripture_book": "Malachi",
+    "file": "sermons/016-the-means-of-grace.md",
+    "word_count": 7260,
+    "themes": [
+      "Means of Grace",
+      "Church, Ministry, and Worship"
+    ],
+    "summary": "Wesley defends the means of grace—prayer, searching the Scriptures, and the Lord’s Supper—as appointed channels of grace. He warns both against neglecting them and against trusting in them instead of Christ.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.xvi.html"
+  },
+  {
+    "number": 17,
+    "title": "The Circumcision of the Heart",
+    "scripture": "Romans 2:29",
+    "scripture_book": "Romans",
+    "file": "sermons/017-the-circumcision-of-the-heart.md",
+    "word_count": 4609,
+    "themes": [
+      "Sanctification & Christian Perfection",
+      "Practical Holiness"
+    ],
+    "summary": "True religion is circumcision of the heart: humility, faith, hope, and love filling the soul. Wesley presents this inward holiness as the mark of a real Christian.",
+    "occasion": "Preached at St. Mary’s, Oxford, before the University, on January 1, 1733.",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.xvii.html"
+  },
+  {
+    "number": 18,
+    "title": "The Marks of the New Birth",
+    "scripture": "John 3:8",
+    "scripture_book": "John",
+    "file": "sermons/018-the-marks-of-the-new-birth.md",
+    "word_count": 4936,
+    "themes": [
+      "New Birth"
+    ],
+    "summary": "The marks of the new birth are faith, hope, and love. Wesley shows how these graces distinguish one born of God from one who has only outward religion.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.xviii.html"
+  },
+  {
+    "number": 19,
+    "title": "The Great Privilege of Those That Are Born of God",
+    "scripture": "1 John 3:9",
+    "scripture_book": "1 John",
+    "file": "sermons/019-the-great-privilege-of-those-that-are-born-of-god.md",
+    "word_count": 4358,
+    "themes": [
+      "New Birth"
+    ],
+    "summary": "Whoever is born of God does not commit sin. Wesley explains the new birth and then shows in what sense a child of God is kept from habitual and wilful sin.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.xix.html"
+  },
+  {
+    "number": 20,
+    "title": "The Lord Our Righteousness",
+    "scripture": "Jeremiah 23:6",
+    "scripture_book": "Jeremiah",
+    "file": "sermons/020-the-lord-our-righteousness.md",
+    "word_count": 5164,
+    "themes": [
+      "Justification & Faith"
+    ],
+    "summary": "Wesley defends the doctrine that Christ is the Lord our righteousness. He explains what Christ’s righteousness is, when it is imputed, and how that imputation answers both legalism and antinomianism.",
+    "occasion": "(Preached at the chapel in West-Street, Seven Dials, on Sunday, Nov. 24, 1765)",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.xx.html"
+  },
+  {
+    "number": 21,
+    "title": "Upon Our Lord's Sermon on the Mount, Discourse I",
+    "scripture": "Matthew 5:1-4",
+    "scripture_book": "Matthew",
+    "file": "sermons/021-upon-our-lords-sermon-on-the-mount-discourse-i.md",
+    "word_count": 6493,
+    "themes": [
+      "Sermon on the Mount"
+    ],
+    "summary": "The first discourse on the Sermon on the Mount presents Christ’s teaching as the way to heaven for all people. Wesley begins with the poor in spirit and those who mourn.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.xxi.html"
+  },
+  {
+    "number": 22,
+    "title": "Upon Our Lord's Sermon on the Mount, Discourse II",
+    "scripture": "Matthew 5:5-7",
+    "scripture_book": "Matthew",
+    "file": "sermons/022-upon-our-lords-sermon-on-the-mount-discourse-ii.md",
+    "word_count": 6810,
+    "themes": [
+      "Sermon on the Mount"
+    ],
+    "summary": "Wesley expounds the meek, those who hunger and thirst after righteousness, and the merciful, showing that these tempers belong to real inward religion.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.xxii.html"
+  },
+  {
+    "number": 23,
+    "title": "Upon Our Lord's Sermon on the Mount, Discourse III",
+    "scripture": "Matthew 5:8-12",
+    "scripture_book": "Matthew",
+    "file": "sermons/023-upon-our-lords-sermon-on-the-mount-discourse-iii.md",
+    "word_count": 7149,
+    "themes": [
+      "Sermon on the Mount"
+    ],
+    "summary": "This discourse treats the pure in heart, the peacemakers, and those persecuted for righteousness, as the remaining beatitudes of inward holiness.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.xxiii.html"
+  },
+  {
+    "number": 24,
+    "title": "Upon Our Lord's Sermon on the Mount, Discourse IV",
+    "scripture": "Matthew 5:13-16",
+    "scripture_book": "Matthew",
+    "file": "sermons/024-upon-our-lords-sermon-on-the-mount-discourse-iv.md",
+    "word_count": 6866,
+    "themes": [
+      "Sermon on the Mount",
+      "Social Holiness & Stewardship"
+    ],
+    "summary": "Christians are the salt of the earth and the light of the world. Wesley insists that Christianity is essentially a social religion and cannot be turned into a solitary one.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.xxiv.html"
+  },
+  {
+    "number": 25,
+    "title": "Upon Our Lord's Sermon on the Mount, Discourse V",
+    "scripture": "Matthew 5:17-20",
+    "scripture_book": "Matthew",
+    "file": "sermons/025-upon-our-lords-sermon-on-the-mount-discourse-v.md",
+    "word_count": 7484,
+    "themes": [
+      "Sermon on the Mount"
+    ],
+    "summary": "Christ came not to destroy the law but to fulfil it. Wesley explains the abiding moral law and the righteousness that must exceed that of the scribes and Pharisees.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.xxv.html"
+  },
+  {
+    "number": 26,
+    "title": "Upon Our Lord's Sermon on the Mount, Discourse VI",
+    "scripture": "Matthew 6:1-15",
+    "scripture_book": "Matthew",
+    "file": "sermons/026-upon-our-lords-sermon-on-the-mount-discourse-vi.md",
+    "word_count": 6929,
+    "themes": [
+      "Sermon on the Mount"
+    ],
+    "summary": "Wesley treats almsgiving, prayer, and the Lord’s Prayer as acts of righteousness done to God rather than for human praise.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.xxvi.html"
+  },
+  {
+    "number": 27,
+    "title": "Upon Our Lord's Sermon on the Mount, Discourse VII",
+    "scripture": "Matthew 6:16-18",
+    "scripture_book": "Matthew",
+    "file": "sermons/027-upon-our-lords-sermon-on-the-mount-discourse-vii.md",
+    "word_count": 7270,
+    "themes": [
+      "Sermon on the Mount"
+    ],
+    "summary": "Fasting is presented as a help to prayer and self-denial, not as a meritorious work. Wesley explains its grounds, reasons, and ends.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.xxvii.html"
+  },
+  {
+    "number": 28,
+    "title": "Upon Our Lord's Sermon on the Mount, Discourse VIII",
+    "scripture": "Matthew 6:19-23",
+    "scripture_book": "Matthew",
+    "file": "sermons/028-upon-our-lords-sermon-on-the-mount-discourse-viii.md",
+    "word_count": 7463,
+    "themes": [
+      "Sermon on the Mount"
+    ],
+    "summary": "Believers must not lay up treasures on earth. Wesley contrasts the single eye fixed on God with the evil eye set on worldly gain.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.xxviii.html"
+  },
+  {
+    "number": 29,
+    "title": "Upon Our Lord's Sermon on the Mount, Discourse IX",
+    "scripture": "Matthew 6:24-34",
+    "scripture_book": "Matthew",
+    "file": "sermons/029-upon-our-lords-sermon-on-the-mount-discourse-ix.md",
+    "word_count": 6647,
+    "themes": [
+      "Sermon on the Mount"
+    ],
+    "summary": "No one can serve God and mammon. Wesley warns against anxious care for food and clothing and calls hearers to seek first the kingdom of God.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.xxix.html"
+  },
+  {
+    "number": 30,
+    "title": "Upon Our Lord's Sermon on the Mount, Discourse X",
+    "scripture": "Matthew 7:1-12",
+    "scripture_book": "Matthew",
+    "file": "sermons/030-upon-our-lords-sermon-on-the-mount-discourse-x.md",
+    "word_count": 5038,
+    "themes": [
+      "Sermon on the Mount"
+    ],
+    "summary": "Wesley expounds Christ’s warnings against judging others, against giving holy things to those who will abuse them, and the promise that the Father gives good things to those who ask.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.xxx.html"
+  },
+  {
+    "number": 31,
+    "title": "Upon Our Lord's Sermon on the Mount, Discourse XI",
+    "scripture": "Matthew 7:13-14",
+    "scripture_book": "Matthew",
+    "file": "sermons/031-upon-our-lords-sermon-on-the-mount-discourse-xi.md",
+    "word_count": 3629,
+    "themes": [
+      "Sermon on the Mount"
+    ],
+    "summary": "The way to life is narrow and the way to destruction is broad. Wesley describes the properties of each way and urges hearers to enter the strait gate.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.xxxi.html"
+  },
+  {
+    "number": 32,
+    "title": "Upon Our Lord's Sermon on the Mount, Discourse XII",
+    "scripture": "Matthew 7:15-20",
+    "scripture_book": "Matthew",
+    "file": "sermons/032-upon-our-lords-sermon-on-the-mount-discourse-xii.md",
+    "word_count": 4080,
+    "themes": [
+      "Sermon on the Mount"
+    ],
+    "summary": "False prophets come in sheep’s clothing. Wesley teaches that they are known by their fruits, and that good fruit comes only from a good tree.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.xxxii.html"
+  },
+  {
+    "number": 33,
+    "title": "Upon Our Lord's Sermon on the Mount, Discourse XIII",
+    "scripture": "Matthew 7:21-27",
+    "scripture_book": "Matthew",
+    "file": "sermons/033-upon-our-lords-sermon-on-the-mount-discourse-xiii.md",
+    "word_count": 4622,
+    "themes": [
+      "Sermon on the Mount"
+    ],
+    "summary": "Not everyone who says ‘Lord, Lord’ will enter the kingdom. Wesley closes the Sermon on the Mount by contrasting the house built on the rock with the house built on the sand.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.xxxiii.html"
+  },
+  {
+    "number": 34,
+    "title": "The Original, Nature, Properties, and Use of the Law",
+    "scripture": "Romans 7:12",
+    "scripture_book": "Romans",
+    "file": "sermons/034-the-original-nature-properties-and-use-of-the-law.md",
+    "word_count": 5939,
+    "themes": [
+      "Practical Holiness"
+    ],
+    "summary": "Wesley traces the origin of the law in God’s eternal nature, its holiness, and its uses: to convince of sin, to lead to Christ, and to remain a rule of life for believers.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.xxxiv.html"
+  },
+  {
+    "number": 35,
+    "title": "The Law Established through Faith, Discourse I",
+    "scripture": "Romans 3:31",
+    "scripture_book": "Romans",
+    "file": "sermons/035-the-law-established-through-faith-discourse-i.md",
+    "word_count": 4658,
+    "themes": [
+      "Justification & Faith"
+    ],
+    "summary": "Faith does not make void the law. In this first discourse Wesley shows that preaching justification by faith establishes the law by bringing sinners to the only way of fulfilling it.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.xxxv.html"
+  },
+  {
+    "number": 36,
+    "title": "The Law Established through Faith, Discourse II",
+    "scripture": "Romans 3:31",
+    "scripture_book": "Romans",
+    "file": "sermons/036-the-law-established-through-faith-discourse-ii.md",
+    "word_count": 3895,
+    "themes": [
+      "Justification & Faith"
+    ],
+    "summary": "The second discourse shows that faith establishes the law by producing holiness of heart and life, so that believers walk in the commandments from love.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.xxxvi.html"
+  },
+  {
+    "number": 37,
+    "title": "The Nature of Enthusiasm",
+    "scripture": "Acts 26:24",
+    "scripture_book": "Acts",
+    "file": "sermons/037-the-nature-of-enthusiasm.md",
+    "word_count": 5162,
+    "themes": [
+      "Practical Holiness"
+    ],
+    "summary": "Enthusiasm is a disorder of the mind that mistakes imagination for the leading of the Spirit. Wesley distinguishes real guidance of God from this religious delusion.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.xxxvii.html"
+  },
+  {
+    "number": 38,
+    "title": "A Caution against Bigotry",
+    "scripture": "Mark 9:38-39",
+    "scripture_book": "Mark",
+    "file": "sermons/038-a-caution-against-bigotry.md",
+    "word_count": 5753,
+    "themes": [
+      "Catholic Spirit"
+    ],
+    "summary": "Bigotry forbids others to do good because they do not follow with us. Wesley defends those who cast out devils in Christ’s name even if they are not of our company.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.xxxviii.html"
+  },
+  {
+    "number": 39,
+    "title": "Catholic Spirit",
+    "scripture": "2 Kings 10:15",
+    "scripture_book": "2 Kings",
+    "file": "sermons/039-catholic-spirit.md",
+    "word_count": 5683,
+    "themes": [
+      "Catholic Spirit"
+    ],
+    "summary": "Though opinions and modes of worship differ, Wesley asks whether the heart is right with God and with one’s neighbour. Catholic spirit is love that joins hands across those differences.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.xxxix.html"
+  },
+  {
+    "number": 40,
+    "title": "Christian Perfection",
+    "scripture": "Philippians 3:12",
+    "scripture_book": "Philippians",
+    "file": "sermons/040-christian-perfection.md",
+    "word_count": 9579,
+    "themes": [
+      "Sanctification & Christian Perfection"
+    ],
+    "summary": "Wesley defines Christian perfection as perfect love of God and neighbour, not freedom from ignorance, mistakes, or temptation. He answers objections and urges believers to press toward this holiness.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.xl.html"
+  },
+  {
+    "number": 41,
+    "title": "Wandering Thoughts",
+    "scripture": "2 Corinthians 10:5",
+    "scripture_book": "2 Corinthians",
+    "file": "sermons/041-wandering-thoughts.md",
+    "word_count": 3909,
+    "themes": [
+      "Temptation & Spiritual Warfare"
+    ],
+    "summary": "Wandering thoughts are distinguished by kind, occasion, and moral weight. Wesley shows which thoughts are sinful and from which distractions a believer may pray to be delivered.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.xli.html"
+  },
+  {
+    "number": 42,
+    "title": "Satan's Devices",
+    "scripture": "2 Corinthians 2:11",
+    "scripture_book": "2 Corinthians",
+    "file": "sermons/042-satans-devices.md",
+    "word_count": 4972,
+    "themes": [
+      "Temptation & Spiritual Warfare"
+    ],
+    "summary": "Satan divides the gospel against itself, setting faith against works or one truth against another. Wesley exposes this device and calls believers to hold the whole counsel of God.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.xlii.html"
+  },
+  {
+    "number": 43,
+    "title": "The Scripture Way of Salvation",
+    "scripture": "Ephesians 2:8",
+    "scripture_book": "Ephesians",
+    "file": "sermons/043-the-scripture-way-of-salvation.md",
+    "word_count": 4670,
+    "themes": [
+      "Prevenient Grace",
+      "Justification & Faith",
+      "Sanctification & Christian Perfection"
+    ],
+    "summary": "Salvation is present deliverance from sin and recovery of the divine image. Wesley defines the faith through which we are saved and how repentance, faith, and holiness belong together.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.xliii.html"
+  },
+  {
+    "number": 44,
+    "title": "Original Sin",
+    "scripture": "Genesis 6:5",
+    "scripture_book": "Genesis",
+    "file": "sermons/044-original-sin.md",
+    "word_count": 4798,
+    "themes": [
+      "Prevenient Grace",
+      "Original Sin & Human Nature"
+    ],
+    "summary": "Against flattering views of human nature, Wesley argues from Scripture and experience that every imagination of the unrenewed heart is corrupt. Original sin is the ground of the need for new birth.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.xliv.html"
+  },
+  {
+    "number": 45,
+    "title": "The New Birth",
+    "scripture": "John 3:7",
+    "scripture_book": "John",
+    "file": "sermons/045-the-new-birth.md",
+    "word_count": 5377,
+    "themes": [
+      "New Birth"
+    ],
+    "summary": "Justification changes our relation to God; the new birth changes our nature. Wesley explains why the new birth is necessary, what it is, and what follows from it.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.xlv.html"
+  },
+  {
+    "number": 46,
+    "title": "The Wilderness State",
+    "scripture": "John 16:22",
+    "scripture_book": "John",
+    "file": "sermons/046-the-wilderness-state.md",
+    "word_count": 6223,
+    "themes": [
+      "Temptation & Spiritual Warfare"
+    ],
+    "summary": "Some believers lose the joy of faith and enter a wilderness state of darkness. Wesley describes that condition, its causes, and the way of restoration.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.xlvi.html"
+  },
+  {
+    "number": 47,
+    "title": "Heaviness through Manifold Temptations",
+    "scripture": "1 Peter 1:6",
+    "scripture_book": "1 Peter",
+    "file": "sermons/047-heaviness-through-manifold-temptations.md",
+    "word_count": 5066,
+    "themes": [
+      "Temptation & Spiritual Warfare"
+    ],
+    "summary": "Heaviness through manifold temptations is distinguished from the wilderness state. Wesley considers who suffers it, what it is, why God permits it, and what ends it serves.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.xlvii.html"
+  },
+  {
+    "number": 48,
+    "title": "Self-Denial",
+    "scripture": "Luke 9:23",
+    "scripture_book": "Luke",
+    "file": "sermons/048-self-denial.md",
+    "word_count": 4805,
+    "themes": [
+      "Practical Holiness"
+    ],
+    "summary": "Self-denial and taking up the cross are required of every disciple, not only of apostles or martyrs. Without them no one can fully follow Christ.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.xlviii.html"
+  },
+  {
+    "number": 49,
+    "title": "The Cure of Evil-Speaking",
+    "scripture": "Matthew 18:15-17",
+    "scripture_book": "Matthew",
+    "file": "sermons/049-the-cure-of-evil-speaking.md",
+    "word_count": 4476,
+    "themes": [
+      "Social Holiness & Stewardship"
+    ],
+    "summary": "Evil-speaking is repeating a fault of someone who is absent. Wesley prescribes the cure: speak evil of no one, and if a brother sins, go to him privately according to Christ’s rule.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.xlix.html"
+  },
+  {
+    "number": 50,
+    "title": "The Use of Money",
+    "scripture": "Luke 16:9",
+    "scripture_book": "Luke",
+    "file": "sermons/050-the-use-of-money.md",
+    "word_count": 5181,
+    "themes": [
+      "Social Holiness & Stewardship"
+    ],
+    "summary": "Wesley’s rule for money is gain all you can, save all you can, and give all you can, without harming body, mind, neighbour, or soul.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.l.html"
+  },
+  {
+    "number": 51,
+    "title": "The Good Steward",
+    "scripture": "Luke 16:2",
+    "scripture_book": "Luke",
+    "file": "sermons/051-the-good-steward.md",
+    "word_count": 5679,
+    "themes": [
+      "Social Holiness & Stewardship"
+    ],
+    "summary": "Human beings are God’s stewards of time, talents, goods, and the gospel. Wesley presses the duty of faithful stewardship because an account must soon be given.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.li.html"
+  },
+  {
+    "number": 52,
+    "title": "The Reformation of Manners",
+    "scripture": "Psalm 94:16",
+    "scripture_book": "Psalm",
+    "file": "sermons/052-the-reformation-of-manners.md",
+    "word_count": 7762,
+    "themes": [
+      "Social Holiness & Stewardship"
+    ],
+    "summary": "Preached for the Society for the Reformation of Manners, this sermon recounts that society’s work against public vice and defends united Christian action against wickedness.",
+    "occasion": "Preached before the Society for Reformation of Manners on Sunday, January 30, 1763 at the Chapel in West-Street, Seven-Dials",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.lii.html"
+  },
+  {
+    "number": 53,
+    "title": "On the Death of the Rev. Mr. George Whitefield",
+    "scripture": "Numbers 23:10",
+    "scripture_book": "Numbers",
+    "file": "sermons/053-on-the-death-of-the-rev-mr-george-whitefield.md",
+    "word_count": 6474,
+    "themes": [
+      "Occasional and Historical Sermons"
+    ],
+    "summary": "Wesley’s funeral sermon for George Whitefield sketches Whitefield’s life, character, and the lessons of his death, calling hearers to follow him as he followed Christ.",
+    "occasion": "Preached at the Chapel in Tottenham-Court Road and at the Tabernacle, near Moorfields, on Sunday, November 18, 1770.",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.v.liii.html"
+  },
+  {
+    "number": 54,
+    "title": "On Eternity",
+    "scripture": "Psalm 90:2",
+    "scripture_book": "Psalm",
+    "file": "sermons/054-on-eternity.md",
+    "word_count": 3994,
+    "themes": [
+      "Trinity, God, and Creation"
+    ],
+    "summary": "Eternity is too vast for the human mind, yet Scripture reveals it. Wesley considers eternal duration and the everlasting state of the righteous and the wicked.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.i.html"
+  },
+  {
+    "number": 55,
+    "title": "On the Trinity",
+    "scripture": "1 John 5:7",
+    "scripture_book": "1 John",
+    "file": "sermons/055-on-the-trinity.md",
+    "word_count": 2949,
+    "themes": [
+      "Trinity, God, and Creation"
+    ],
+    "summary": "Wesley insists on the fact of the Three-One God without requiring a philosophical explanation. Opinion is not religion, and the Trinity is a truth closely joined to vital faith.",
+    "occasion": "Some days since I was desired to preach on this text. I did so yesterday morning. In the afternoon I was pressed to write down and print my sermon, if possible, before I left Cork. I have wrote it this morning; but I must beg the reader to make allowance for the disadvantages I am under; as I have not here any books to consult, nor indeed any time to consult them. —Cork, May 8, 1775. Advertisement",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.ii.html"
+  },
+  {
+    "number": 56,
+    "title": "God's Approbation of His Works",
+    "scripture": "Genesis 1:31",
+    "scripture_book": "Genesis",
+    "file": "sermons/056-gods-approbation-of-his-works.md",
+    "word_count": 3567,
+    "themes": [
+      "Trinity, God, and Creation"
+    ],
+    "summary": "God saw that his creation was very good. Wesley considers the original goodness of the creation and how that goodness displays God’s wisdom and love.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.iii.html"
+  },
+  {
+    "number": 57,
+    "title": "On the Fall of Man",
+    "scripture": "Genesis 3:19",
+    "scripture_book": "Genesis",
+    "file": "sermons/057-on-the-fall-of-man.md",
+    "word_count": 4144,
+    "themes": [
+      "Original Sin & Human Nature"
+    ],
+    "summary": "Pain exists because sin exists. Wesley traces the fall of man, its effects on body and soul, and the mercy that still preserves the fallen race.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.iv.html"
+  },
+  {
+    "number": 58,
+    "title": "On Predestination",
+    "scripture": "Romans 8:29-30",
+    "scripture_book": "Romans",
+    "file": "sermons/058-on-predestination.md",
+    "word_count": 2512,
+    "themes": [
+      "Prevenient Grace"
+    ],
+    "summary": "Wesley treats predestination as God’s foreknowledge and purpose concerning believers, rejecting absolute decrees that make God the author of damnation.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.v.html"
+  },
+  {
+    "number": 59,
+    "title": "God's Love to Fallen Man",
+    "scripture": "Romans 5:15",
+    "scripture_book": "Romans",
+    "file": "sermons/059-gods-love-to-fallen-man.md",
+    "word_count": 4234,
+    "themes": [
+      "Prevenient Grace"
+    ],
+    "summary": "The fall brought loss, but God’s love to fallen man is greater than the offence. Wesley shows how redemption answers the ruin of Adam’s race.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.vi.html"
+  },
+  {
+    "number": 60,
+    "title": "The General Deliverance",
+    "scripture": "Romans 8:19-22",
+    "scripture_book": "Romans",
+    "file": "sermons/060-the-general-deliverance.md",
+    "word_count": 5068,
+    "themes": [
+      "Last Things"
+    ],
+    "summary": "The whole creation groans. Wesley considers the original state of animals, their present suffering, and their future deliverance at the manifestation of God’s children.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.vii.html"
+  },
+  {
+    "number": 61,
+    "title": "The Mystery of Iniquity",
+    "scripture": "2 Thessalonians 2:7",
+    "scripture_book": "2 Thessalonians",
+    "file": "sermons/061-the-mystery-of-iniquity.md",
+    "word_count": 6031,
+    "themes": [
+      "Practical Holiness"
+    ],
+    "summary": "The mystery of iniquity has worked since the apostolic age. Wesley traces how sin spread in the church and world, and how God has restrained and will finally destroy it.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.viii.html"
+  },
+  {
+    "number": 62,
+    "title": "The End of Christ's Coming",
+    "scripture": "1 John 3:8",
+    "scripture_book": "1 John",
+    "file": "sermons/062-the-end-of-christs-coming.md",
+    "word_count": 4275,
+    "themes": [
+      "Practical Holiness"
+    ],
+    "summary": "The Son of God was manifested to destroy the works of the devil. Wesley describes those works in the soul and shows how Christ undoes them.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.ix.html"
+  },
+  {
+    "number": 63,
+    "title": "The General Spread of the Gospel",
+    "scripture": "Isaiah 11:9",
+    "scripture_book": "Isaiah",
+    "file": "sermons/063-the-general-spread-of-the-gospel.md",
+    "word_count": 4819,
+    "themes": [
+      "Last Things"
+    ],
+    "summary": "The earth is still covered with darkness, but Wesley expects the knowledge of the Lord to fill the earth. He considers the present state of the world and the promised spread of the gospel.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.x.html"
+  },
+  {
+    "number": 64,
+    "title": "The New Creation",
+    "scripture": "Revelation 21:5",
+    "scripture_book": "Revelation",
+    "file": "sermons/064-the-new-creation.md",
+    "word_count": 3182,
+    "themes": [
+      "Last Things"
+    ],
+    "summary": "God will make all things new. Wesley describes the new creation that follows the general judgment, when righteousness dwells in a restored heaven and earth.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.xi.html"
+  },
+  {
+    "number": 65,
+    "title": "The Duty of Reproving Our Neighbour",
+    "scripture": "Leviticus 19:17",
+    "scripture_book": "Leviticus",
+    "file": "sermons/065-the-duty-of-reproving-our-neighbour.md",
+    "word_count": 3405,
+    "themes": [
+      "Social Holiness & Stewardship"
+    ],
+    "summary": "Reproving a neighbour is a commanded duty of love. Wesley explains what is to be reproved, whom we must reprove, and the spirit in which the reproof should be given.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.xii.html"
+  },
+  {
+    "number": 66,
+    "title": "The Signs of the Times",
+    "scripture": "Matthew 16:3",
+    "scripture_book": "Matthew",
+    "file": "sermons/066-the-signs-of-the-times.md",
+    "word_count": 3946,
+    "themes": [
+      "Occasional and Historical Sermons"
+    ],
+    "summary": "The Pharisees could read the sky but not the signs of the times. Wesley asks whether the present age shows signs of approaching judgment or of a wider work of God.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.xiii.html"
+  },
+  {
+    "number": 67,
+    "title": "On Divine Providence",
+    "scripture": "Luke 12:7",
+    "scripture_book": "Luke",
+    "file": "sermons/067-on-divine-providence.md",
+    "word_count": 5233,
+    "themes": [
+      "Trinity, God, and Creation"
+    ],
+    "summary": "Divine providence extends to the smallest things, even the hairs of the head. Wesley defends particular providence against those who limit God’s care to general laws.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.xiv.html"
+  },
+  {
+    "number": 68,
+    "title": "The Wisdom of God's Counsels",
+    "scripture": "Romans 11:33",
+    "scripture_book": "Romans",
+    "file": "sermons/068-the-wisdom-of-gods-counsels.md",
+    "word_count": 5135,
+    "themes": [
+      "Trinity, God, and Creation"
+    ],
+    "summary": "God’s wisdom is seen in his counsels, especially in the way of salvation. Wesley invites wonder at the depth of that wisdom rather than proud speculation.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.xv.html"
+  },
+  {
+    "number": 69,
+    "title": "The Imperfection of Human Knowledge",
+    "scripture": "1 Corinthians 13:9",
+    "scripture_book": "1 Corinthians",
+    "file": "sermons/069-the-imperfection-of-human-knowledge.md",
+    "word_count": 5818,
+    "themes": [
+      "Practical Holiness"
+    ],
+    "summary": "Human knowledge is partial. Wesley shows the limits of our understanding of God, ourselves, and the creation, and the humility those limits require.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.xvi.html"
+  },
+  {
+    "number": 70,
+    "title": "The Case of Reason Impartially Considered",
+    "scripture": "1 Corinthians 14:20",
+    "scripture_book": "1 Corinthians",
+    "file": "sermons/070-the-case-of-reason-impartially-considered.md",
+    "word_count": 4302,
+    "themes": [
+      "Practical Holiness"
+    ],
+    "summary": "Reason is a gift of God, neither to be despised nor exalted above revelation. Wesley considers what reason can do in religion and where it must yield to faith.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.xvii.html"
+  },
+  {
+    "number": 71,
+    "title": "Of Good Angels",
+    "scripture": "Hebrews 1:14",
+    "scripture_book": "Hebrews",
+    "file": "sermons/071-of-good-angels.md",
+    "word_count": 3805,
+    "themes": [
+      "Practical Holiness"
+    ],
+    "summary": "Good angels are ministering spirits sent to serve the heirs of salvation. Wesley describes their nature, powers, and the ways they assist believers.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.xviii.html"
+  },
+  {
+    "number": 72,
+    "title": "Of Evil Angels",
+    "scripture": "Ephesians 6:12",
+    "scripture_book": "Ephesians",
+    "file": "sermons/072-of-evil-angels.md",
+    "word_count": 4472,
+    "themes": [
+      "Temptation & Spiritual Warfare"
+    ],
+    "summary": "Evil angels are real, powerful, and malicious. Wesley describes their nature and employment, and the believer’s warfare against them.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.xix.html"
+  },
+  {
+    "number": 73,
+    "title": "Of Hell",
+    "scripture": "Mark 9:48",
+    "scripture_book": "Mark",
+    "file": "sermons/073-of-hell.md",
+    "word_count": 4517,
+    "themes": [
+      "Last Things"
+    ],
+    "summary": "Hell is the place of punishment where the worm does not die and the fire is not quenched. Wesley treats the reality, duration, and misery of that state.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.xx.html"
+  },
+  {
+    "number": 74,
+    "title": "Of the Church",
+    "scripture": "Ephesians 4:1-6",
+    "scripture_book": "Ephesians",
+    "file": "sermons/074-of-the-church.md",
+    "word_count": 3890,
+    "themes": [
+      "Catholic Spirit",
+      "Church, Ministry, and Worship"
+    ],
+    "summary": "The church is the catholic or universal body of those who worship God in spirit, and also particular congregations. Wesley explains what the church is and what it means to walk worthy of that calling.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.xxi.html"
+  },
+  {
+    "number": 75,
+    "title": "On Schism",
+    "scripture": "1 Corinthians 12:25",
+    "scripture_book": "1 Corinthians",
+    "file": "sermons/075-on-schism.md",
+    "word_count": 4003,
+    "themes": [
+      "Catholic Spirit",
+      "Church, Ministry, and Worship"
+    ],
+    "summary": "Schism is not merely separation from a national church but a causeless breach of love among Christians. Wesley defines its nature and its evil.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.xxii.html"
+  },
+  {
+    "number": 76,
+    "title": "On Perfection",
+    "scripture": "Hebrews 6:1",
+    "scripture_book": "Hebrews",
+    "file": "sermons/076-on-perfection.md",
+    "word_count": 5901,
+    "themes": [
+      "Sanctification & Christian Perfection"
+    ],
+    "summary": "Going on to perfection means leaving first principles and pressing toward mature holiness. Wesley defines perfection, answers objections, and appeals to those who oppose it.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.xxiii.html"
+  },
+  {
+    "number": 77,
+    "title": "Spiritual Worship",
+    "scripture": "1 John 5:20",
+    "scripture_book": "1 John",
+    "file": "sermons/077-spiritual-worship.md",
+    "word_count": 4417,
+    "themes": [
+      "Church, Ministry, and Worship"
+    ],
+    "summary": "Jesus Christ is the true God and eternal life. Wesley explains those titles and draws inferences for worship that is spiritual rather than merely formal.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.xxiv.html"
+  },
+  {
+    "number": 78,
+    "title": "Spiritual Idolatry",
+    "scripture": "1 John 5:21",
+    "scripture_book": "1 John",
+    "file": "sermons/078-spiritual-idolatry.md",
+    "word_count": 3828,
+    "themes": [
+      "Practical Holiness"
+    ],
+    "summary": "Little children, keep yourselves from idols. Wesley identifies the idols of the heart and shows how believers may keep themselves from spiritual idolatry.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.xxv.html"
+  },
+  {
+    "number": 79,
+    "title": "On Dissipation",
+    "scripture": "1 Corinthians 7:35",
+    "scripture_book": "1 Corinthians",
+    "file": "sermons/079-on-dissipation.md",
+    "word_count": 3294,
+    "themes": [
+      "Practical Holiness"
+    ],
+    "summary": "Dissipation scatters the mind from God. Wesley warns against the hurry, amusements, and inward wandering that unfit the soul for prayer and holiness.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.xxvi.html"
+  },
+  {
+    "number": 80,
+    "title": "On Friendship with the World",
+    "scripture": "James 4:4",
+    "scripture_book": "James",
+    "file": "sermons/080-on-friendship-with-the-world.md",
+    "word_count": 5059,
+    "themes": [
+      "Practical Holiness"
+    ],
+    "summary": "Friendship with the world is enmity with God. Wesley defines the world as those who do not fear God, and warns against inward conformity to their spirit.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.xxvii.html"
+  },
+  {
+    "number": 81,
+    "title": "In What Sense We Are to Leave the World",
+    "scripture": "2 Corinthians 6:17-18",
+    "scripture_book": "2 Corinthians",
+    "file": "sermons/081-in-what-sense-we-are-to-leave-the-world.md",
+    "word_count": 4896,
+    "themes": [
+      "Practical Holiness"
+    ],
+    "summary": "Come out from among them and be separate. Wesley explains in what sense Christians must leave the world without abandoning ordinary duties or lawful callings.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.xxviii.html"
+  },
+  {
+    "number": 82,
+    "title": "On Temptation",
+    "scripture": "1 Corinthians 10:13",
+    "scripture_book": "1 Corinthians",
+    "file": "sermons/082-on-temptation.md",
+    "word_count": 4054,
+    "themes": [
+      "Temptation & Spiritual Warfare"
+    ],
+    "summary": "No temptation has overtaken believers except what is common to man. Wesley considers the nature of temptation, God’s faithfulness, and the way of escape he provides.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.xxix.html"
+  },
+  {
+    "number": 83,
+    "title": "On Patience",
+    "scripture": "James 1:4",
+    "scripture_book": "James",
+    "file": "sermons/083-on-patience.md",
+    "word_count": 3531,
+    "themes": [
+      "Sanctification & Christian Perfection"
+    ],
+    "summary": "Patience must have her perfect work. Wesley shows why trials are appointed and how patient endurance completes Christian character.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.xxx.html"
+  },
+  {
+    "number": 84,
+    "title": "The Important Question",
+    "scripture": "Matthew 16:26",
+    "scripture_book": "Matthew",
+    "file": "sermons/084-the-important-question.md",
+    "word_count": 5374,
+    "themes": [
+      "Practical Holiness"
+    ],
+    "summary": "What shall it profit a man to gain the whole world and lose his soul? Wesley presses this question on those absorbed in earthly gain.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.xxxi.html"
+  },
+  {
+    "number": 85,
+    "title": "On Working Out Our Own Salvation",
+    "scripture": "Philippians 2:12-13",
+    "scripture_book": "Philippians",
+    "file": "sermons/085-on-working-out-our-own-salvation.md",
+    "word_count": 3415,
+    "themes": [
+      "Prevenient Grace"
+    ],
+    "summary": "God works in us to will and to do; therefore we must work out our own salvation. Wesley holds divine grace and human diligence together.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.xxxii.html"
+  },
+  {
+    "number": 86,
+    "title": "A Call to Backsliders",
+    "scripture": "Psalm 77:7-8",
+    "scripture_book": "Psalm",
+    "file": "sermons/086-a-call-to-backsliders.md",
+    "word_count": 5806,
+    "themes": [
+      "Repentance and Awakening"
+    ],
+    "summary": "Backsliders often cast away hope and suppose God has forgotten to be gracious. Wesley examines those reasons and answers them with the promises of restoring mercy.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.xxxiii.html"
+  },
+  {
+    "number": 87,
+    "title": "The Danger of Riches",
+    "scripture": "1 Timothy 6:9",
+    "scripture_book": "1 Timothy",
+    "file": "sermons/087-the-danger-of-riches.md",
+    "word_count": 6026,
+    "themes": [
+      "Social Holiness & Stewardship"
+    ],
+    "summary": "Those who desire to be rich fall into temptation. Wesley explains the danger of riches and applies the warning to hearers who pursue wealth.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.xxxiv.html"
+  },
+  {
+    "number": 88,
+    "title": "On Dress",
+    "scripture": "1 Peter 3:3-4",
+    "scripture_book": "1 Peter",
+    "file": "sermons/088-on-dress.md",
+    "word_count": 4674,
+    "themes": [
+      "Social Holiness & Stewardship",
+      "Practical Holiness"
+    ],
+    "summary": "Christian adornment is the hidden person of the heart, not costly clothing. Wesley warns against dress that feeds pride and wastes goods that belong to the poor.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.xxxv.html"
+  },
+  {
+    "number": 89,
+    "title": "The More Excellent Way",
+    "scripture": "1 Corinthians 12:31",
+    "scripture_book": "1 Corinthians",
+    "file": "sermons/089-the-more-excellent-way.md",
+    "word_count": 4862,
+    "themes": [
+      "Sanctification & Christian Perfection"
+    ],
+    "summary": "Charity is the more excellent way above gifts and outward religion. Wesley describes that love and applies it, including to the use of money.",
+    "occasion": "(text from 1872 edition)",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.xxxvi.html"
+  },
+  {
+    "number": 90,
+    "title": "An Israelite Indeed",
+    "scripture": "John 1:47",
+    "scripture_book": "John",
+    "file": "sermons/090-an-israelite-indeed.md",
+    "word_count": 3357,
+    "themes": [
+      "Practical Holiness"
+    ],
+    "summary": "An Israelite indeed is without guile. Wesley describes sincerity before God as the opposite of hypocrisy and false virtue.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.xxxvii.html"
+  },
+  {
+    "number": 91,
+    "title": "On Charity",
+    "scripture": "1 Corinthians 13:1-3",
+    "scripture_book": "1 Corinthians",
+    "file": "sermons/091-on-charity.md",
+    "word_count": 5021,
+    "themes": [
+      "Practical Holiness"
+    ],
+    "summary": "Though one speak with tongues or give all one’s goods, without charity it profits nothing. Wesley defines this love and shows what people commonly put in its place.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.xxxviii.html"
+  },
+  {
+    "number": 92,
+    "title": "On Zeal",
+    "scripture": "Galatians 4:18",
+    "scripture_book": "Galatians",
+    "file": "sermons/092-on-zeal.md",
+    "word_count": 4196,
+    "themes": [
+      "Practical Holiness"
+    ],
+    "summary": "True Christian zeal is fervent love. Wesley describes its nature and properties, and warns against zeal that is bitter, sectarian, or without knowledge.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.xxxix.html"
+  },
+  {
+    "number": 93,
+    "title": "On Redeeming the Time",
+    "scripture": "Ephesians 5:16",
+    "scripture_book": "Ephesians",
+    "file": "sermons/093-on-redeeming-the-time.md",
+    "word_count": 3735,
+    "themes": [
+      "Practical Holiness"
+    ],
+    "summary": "Redeeming the time means buying up every opportunity, especially by avoiding excess sleep and wasted hours. Wesley gives practical directions for using time for God.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.xl.html"
+  },
+  {
+    "number": 94,
+    "title": "On Family Religion",
+    "scripture": "Joshua 24:15",
+    "scripture_book": "Joshua",
+    "file": "sermons/094-on-family-religion.md",
+    "word_count": 4415,
+    "themes": [
+      "Family, Education, and Pastoral Care"
+    ],
+    "summary": "As for me and my house, we will serve the Lord. Wesley considers family religion, who belongs to the household, and how that service is to be maintained.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.xli.html"
+  },
+  {
+    "number": 95,
+    "title": "On the Education of Children",
+    "scripture": "Proverbs 22:6",
+    "scripture_book": "Proverbs",
+    "file": "sermons/095-on-the-education-of-children.md",
+    "word_count": 5436,
+    "themes": [
+      "Family, Education, and Pastoral Care"
+    ],
+    "summary": "Train up a child in the way he should go. Wesley treats the diseases of children’s souls and the duties of parents in education.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.xlii.html"
+  },
+  {
+    "number": 96,
+    "title": "On Obedience to Parents",
+    "scripture": "Colossians 3:20",
+    "scripture_book": "Colossians",
+    "file": "sermons/096-on-obedience-to-parents.md",
+    "word_count": 4296,
+    "themes": [
+      "Family, Education, and Pastoral Care"
+    ],
+    "summary": "Children, obey your parents in the Lord. Wesley grounds this duty in nature and Scripture and answers excuses for disobedience.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.xliii.html"
+  },
+  {
+    "number": 97,
+    "title": "On Obedience to Pastors",
+    "scripture": "Hebrews 13:17",
+    "scripture_book": "Hebrews",
+    "file": "sermons/097-on-obedience-to-pastors.md",
+    "word_count": 3782,
+    "themes": [
+      "Church, Ministry, and Worship",
+      "Family, Education, and Pastoral Care"
+    ],
+    "summary": "Obey them that have the rule over you. Wesley identifies Christian pastors, those who owe them obedience, and the limits and spirit of that submission.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.xliv.html"
+  },
+  {
+    "number": 98,
+    "title": "On Visiting the Sick",
+    "scripture": "Matthew 25:36",
+    "scripture_book": "Matthew",
+    "file": "sermons/098-on-visiting-the-sick.md",
+    "word_count": 4511,
+    "themes": [
+      "Social Holiness & Stewardship",
+      "Family, Education, and Pastoral Care"
+    ],
+    "summary": "Visiting the sick is a work of mercy Christ will own at the last day. Wesley explains what the duty implies, how it is to be done, and who must do it.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.xlv.html"
+  },
+  {
+    "number": 99,
+    "title": "The Reward of the Righteous",
+    "scripture": "Matthew 25:34",
+    "scripture_book": "Matthew",
+    "file": "sermons/099-the-reward-of-the-righteous.md",
+    "word_count": 4647,
+    "themes": [
+      "Social Holiness & Stewardship",
+      "Occasional and Historical Sermons"
+    ],
+    "summary": "Preached before the Humane Society, this sermon reflects on good works and the King’s welcome to those who fed the hungry, clothed the naked, and visited the sick and imprisoned.",
+    "occasion": "Preached before the Humane Society",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.xlvi.html"
+  },
+  {
+    "number": 100,
+    "title": "On Pleasing All Men",
+    "scripture": "Romans 15:2",
+    "scripture_book": "Romans",
+    "file": "sermons/100-on-pleasing-all-men.md",
+    "word_count": 3314,
+    "themes": [
+      "Catholic Spirit"
+    ],
+    "summary": "Let every one of us please his neighbour for his good to edification. Wesley shows how to remove hindrances and use means that help others toward God.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.xlvii.html"
+  },
+  {
+    "number": 101,
+    "title": "The Duty of Constant Communion",
+    "scripture": "Luke 22:19",
+    "scripture_book": "Luke",
+    "file": "sermons/101-the-duty-of-constant-communion.md",
+    "word_count": 4515,
+    "themes": [
+      "Means of Grace",
+      "Church, Ministry, and Worship"
+    ],
+    "summary": "Do this in remembrance of me. Wesley argues that every Christian should receive the Lord’s Supper as often as possible, and answers common objections to constant communion.",
+    "occasion": "The following discourse was written above five-and-fifty years ago, for the use of my pupils at Oxford. I have added very little, but retrenched much; as I then used more words than I do now. But, I thank God, I have not yet seen cause to alter my sentiments in any point which is therein delivered. —1788",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.xlviii.html"
+  },
+  {
+    "number": 102,
+    "title": "Of Former Times",
+    "scripture": "Ecclesiastes 7:10",
+    "scripture_book": "Ecclesiastes",
+    "file": "sermons/102-of-former-times.md",
+    "word_count": 3986,
+    "themes": [
+      "Practical Holiness"
+    ],
+    "summary": "Say not, What is the cause that the former days were better than these? Wesley warns against romanticizing the past and calls hearers to present faithfulness.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.xlix.html"
+  },
+  {
+    "number": 103,
+    "title": "What Is Man?",
+    "scripture": "Psalm 8:3-4",
+    "scripture_book": "Psalm",
+    "file": "sermons/103-what-is-man.md",
+    "word_count": 3044,
+    "themes": [
+      "Original Sin & Human Nature"
+    ],
+    "summary": "When I consider thy heavens, what is man? Wesley considers human insignificance before creation and the surprising dignity God has given to mankind.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.l.html"
+  },
+  {
+    "number": 104,
+    "title": "On Attending the Church Service",
+    "scripture": "1 Samuel 2:17",
+    "scripture_book": "1 Samuel",
+    "file": "sermons/104-on-attending-the-church-service.md",
+    "word_count": 4899,
+    "themes": [
+      "Means of Grace",
+      "Church, Ministry, and Worship"
+    ],
+    "summary": "The sons of Eli made people abhor the offering of the Lord. Wesley laments careless public worship and urges reverent attendance on the church service.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.li.html"
+  },
+  {
+    "number": 105,
+    "title": "On Conscience",
+    "scripture": "2 Corinthians 1:12",
+    "scripture_book": "2 Corinthians",
+    "file": "sermons/105-on-conscience.md",
+    "word_count": 3823,
+    "themes": [
+      "Witness of the Spirit / Assurance"
+    ],
+    "summary": "Conscience is the faculty by which we judge ourselves. Wesley explains its office, its need of the light of Scripture, and a conscience void of offence.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.lii.html"
+  },
+  {
+    "number": 106,
+    "title": "On Faith",
+    "scripture": "Hebrews 11:6",
+    "scripture_book": "Hebrews",
+    "file": "sermons/106-on-faith.md",
+    "word_count": 3192,
+    "themes": [
+      "Justification & Faith"
+    ],
+    "summary": "Without faith it is impossible to please God. Wesley defines faith as divine evidence of things not seen and draws practical inferences.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.liii.html"
+  },
+  {
+    "number": 107,
+    "title": "On God's Vineyard",
+    "scripture": "Isaiah 5:4",
+    "scripture_book": "Isaiah",
+    "file": "sermons/107-on-gods-vineyard.md",
+    "word_count": 4753,
+    "themes": [
+      "Church, Ministry, and Worship"
+    ],
+    "summary": "What could have been done more to my vineyard? Wesley applies Isaiah’s vineyard to the Methodist societies and asks whether doctrine, helps, discipline, and protection have been neglected.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.liv.html"
+  },
+  {
+    "number": 108,
+    "title": "On Riches",
+    "scripture": "Matthew 19:24",
+    "scripture_book": "Matthew",
+    "file": "sermons/108-on-riches.md",
+    "word_count": 3589,
+    "themes": [
+      "Social Holiness & Stewardship"
+    ],
+    "summary": "A rich man shall hardly enter the kingdom of heaven. Wesley describes the hindrances riches place in the way of holiness.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vi.lv.html"
+  },
+  {
+    "number": 109,
+    "title": "What Is Man?",
+    "scripture": "Psalm 8:4",
+    "scripture_book": "Psalm",
+    "file": "sermons/109-what-is-man.md",
+    "word_count": 2585,
+    "themes": [
+      "Original Sin & Human Nature"
+    ],
+    "summary": "What is man? Wesley considers the human body and soul, their frailty, and the mercy of God toward so small and dependent a creature.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vii.i.html"
+  },
+  {
+    "number": 110,
+    "title": "On the Discoveries of Faith",
+    "scripture": "Hebrews 11:1",
+    "scripture_book": "Hebrews",
+    "file": "sermons/110-on-the-discoveries-of-faith.md",
+    "word_count": 3096,
+    "themes": [
+      "Prevenient Grace",
+      "Justification & Faith"
+    ],
+    "summary": "Faith is the evidence of things not seen. Wesley shows how faith opens a world beyond the senses and discovers God, Christ, and the invisible order.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vii.ii.html"
+  },
+  {
+    "number": 111,
+    "title": "On the Omnipresence of God",
+    "scripture": "Jeremiah 23:24",
+    "scripture_book": "Jeremiah",
+    "file": "sermons/111-on-the-omnipresence-of-god.md",
+    "word_count": 2619,
+    "themes": [
+      "Trinity, God, and Creation"
+    ],
+    "summary": "Do not I fill heaven and earth? Wesley meditates on God’s omnipresence and the reverence that truth should produce.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vii.iii.html"
+  },
+  {
+    "number": 112,
+    "title": "The Rich Man and Lazarus",
+    "scripture": "Luke 16:31",
+    "scripture_book": "Luke",
+    "file": "sermons/112-the-rich-man-and-lazarus.md",
+    "word_count": 4868,
+    "themes": [
+      "Last Things"
+    ],
+    "summary": "If they hear not Moses and the prophets, neither will they be persuaded though one rose from the dead. Wesley defends that saying and applies the parable of the rich man and Lazarus.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vii.iv.html"
+  },
+  {
+    "number": 113,
+    "title": "Walking by Sight and Walking by Faith",
+    "scripture": "2 Corinthians 5:7",
+    "scripture_book": "2 Corinthians",
+    "file": "sermons/113-walking-by-sight-and-walking-by-faith.md",
+    "word_count": 3591,
+    "themes": [
+      "Justification & Faith"
+    ],
+    "summary": "We walk by faith, not by sight. Wesley contrasts a life governed by visible things with a life governed by faith in the unseen God.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vii.v.html"
+  },
+  {
+    "number": 114,
+    "title": "The Unity of the Divine Being",
+    "scripture": "Mark 12:32",
+    "scripture_book": "Mark",
+    "file": "sermons/114-the-unity-of-the-divine-being.md",
+    "word_count": 3712,
+    "themes": [
+      "Trinity, God, and Creation"
+    ],
+    "summary": "There is one God. Wesley considers the unity of the divine being and the one religion and happiness that correspond to that unity.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vii.vi.html"
+  },
+  {
+    "number": 115,
+    "title": "The Ministerial Office",
+    "scripture": "Hebrews 5:4",
+    "scripture_book": "Hebrews",
+    "file": "sermons/115-the-ministerial-office.md",
+    "word_count": 3587,
+    "themes": [
+      "Church, Ministry, and Worship"
+    ],
+    "summary": "No man takes this honour to himself, but he that is called of God, as was Aaron. Wesley treats the ministerial office and the necessity of a divine call.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vii.vii.html"
+  },
+  {
+    "number": 116,
+    "title": "Causes of the Inefficacy of Christianity",
+    "scripture": "Jeremiah 8:22",
+    "scripture_book": "Jeremiah",
+    "file": "sermons/116-causes-of-the-inefficacy-of-christianity.md",
+    "word_count": 3895,
+    "themes": [
+      "Practical Holiness"
+    ],
+    "summary": "Is there no balm in Gilead? Wesley asks why Christianity has so little effect, locating the cause in the lives of professing Christians rather than in the gospel itself.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vii.viii.html"
+  },
+  {
+    "number": 117,
+    "title": "On Knowing Christ after the Flesh",
+    "scripture": "2 Corinthians 5:16",
+    "scripture_book": "2 Corinthians",
+    "file": "sermons/117-on-knowing-christ-after-the-flesh.md",
+    "word_count": 2530,
+    "themes": [
+      "Practical Holiness"
+    ],
+    "summary": "Though we have known Christ after the flesh, yet now henceforth know we him no more. Wesley warns against a merely outward, historical knowledge of Christ.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vii.ix.html"
+  },
+  {
+    "number": 118,
+    "title": "On a Single Eye",
+    "scripture": "Matthew 6:22-23",
+    "scripture_book": "Matthew",
+    "file": "sermons/118-on-a-single-eye.md",
+    "word_count": 3554,
+    "themes": [
+      "Practical Holiness"
+    ],
+    "summary": "If thine eye be single, thy whole body shall be full of light. Wesley explains simplicity of intention as the eye that fills the life with light.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vii.x.html"
+  },
+  {
+    "number": 119,
+    "title": "On Worldly Folly",
+    "scripture": "Luke 12:20",
+    "scripture_book": "Luke",
+    "file": "sermons/119-on-worldly-folly.md",
+    "word_count": 2408,
+    "themes": [
+      "Practical Holiness"
+    ],
+    "summary": "God said to the rich fool, Thou fool. Wesley opens that sentence and applies it to hearers who live as if goods could satisfy the soul.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vii.xi.html"
+  },
+  {
+    "number": 120,
+    "title": "On the Wedding Garment",
+    "scripture": "Matthew 22:12",
+    "scripture_book": "Matthew",
+    "file": "sermons/120-on-the-wedding-garment.md",
+    "word_count": 2819,
+    "themes": [
+      "Practical Holiness"
+    ],
+    "summary": "How camest thou in hither not having a wedding garment? Wesley explains the garment as holiness, without which no one is fit for the marriage supper.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vii.xii.html"
+  },
+  {
+    "number": 121,
+    "title": "Human Life a Dream",
+    "scripture": "Psalm 73:20",
+    "scripture_book": "Psalm",
+    "file": "sermons/121-human-life-a-dream.md",
+    "word_count": 3272,
+    "themes": [
+      "Last Things"
+    ],
+    "summary": "As a dream when one awaketh. Wesley compares present life, especially the prosperity of the wicked, to a dream that vanishes before eternity.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vii.xiii.html"
+  },
+  {
+    "number": 122,
+    "title": "On Faith",
+    "scripture": "Hebrews 11:1",
+    "scripture_book": "Hebrews",
+    "file": "sermons/122-on-faith.md",
+    "word_count": 3876,
+    "themes": [
+      "Justification & Faith"
+    ],
+    "summary": "Faith is the substance of things hoped for. Wesley treats faith as the evidence of the invisible world and the foundation of Christian experience.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vii.xiv.html"
+  },
+  {
+    "number": 123,
+    "title": "The Deceitfulness of the Human Heart",
+    "scripture": "Jeremiah 17:9",
+    "scripture_book": "Jeremiah",
+    "file": "sermons/123-the-deceitfulness-of-the-human-heart.md",
+    "word_count": 3466,
+    "themes": [
+      "Original Sin & Human Nature"
+    ],
+    "summary": "The heart is deceitful above all things. Wesley traces the deceit of the human heart from the fall and shows why self-knowledge requires God’s light.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vii.xv.html"
+  },
+  {
+    "number": 124,
+    "title": "The Heavenly Treasure in Earthen Vessels",
+    "scripture": "2 Corinthians 4:7",
+    "scripture_book": "2 Corinthians",
+    "file": "sermons/124-the-heavenly-treasure-in-earthen-vessels.md",
+    "word_count": 2016,
+    "themes": [
+      "Practical Holiness"
+    ],
+    "summary": "We have this treasure in earthen vessels. Wesley considers the gospel treasure committed to weak ministers and the power that belongs to God, not to them.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vii.xvi.html"
+  },
+  {
+    "number": 125,
+    "title": "On Living without God",
+    "scripture": "Ephesians 2:12",
+    "scripture_book": "Ephesians",
+    "file": "sermons/125-on-living-without-god.md",
+    "word_count": 2493,
+    "themes": [
+      "Practical Holiness"
+    ],
+    "summary": "Without Christ, aliens from the commonwealth of Israel, having no hope, and without God in the world. Wesley describes those who live as atheists in practice.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vii.xvii.html"
+  },
+  {
+    "number": 126,
+    "title": "On the Danger of Increasing Riches",
+    "scripture": "Psalm 62:10",
+    "scripture_book": "Psalm",
+    "file": "sermons/126-on-the-danger-of-increasing-riches.md",
+    "word_count": 3588,
+    "themes": [
+      "Social Holiness & Stewardship"
+    ],
+    "summary": "If riches increase, set not your heart upon them. Wesley defines increasing riches, the danger of loving them, and the way to keep the heart free.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.vii.xviii.html"
+  },
+  {
+    "number": 127,
+    "title": "The Trouble and Rest of Good Men",
+    "scripture": "Job 3:17",
+    "scripture_book": "Job",
+    "file": "sermons/127-the-trouble-and-rest-of-good-men.md",
+    "word_count": 3259,
+    "themes": [
+      "Last Things",
+      "Occasional and Historical Sermons"
+    ],
+    "summary": "There the wicked cease from troubling, and there the weary be at rest. Wesley describes how the wicked trouble good men in this life and the rest that awaits the faithful after death.",
+    "occasion": "Preached at St. Mary’s in Oxford, on Sunday, Sept. 21, 1735 Published at the request of several of the hearers",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.viii.i.html"
+  },
+  {
+    "number": 128,
+    "title": "Free Grace",
+    "scripture": "Romans 8:32",
+    "scripture_book": "Romans",
+    "file": "sermons/128-free-grace.md",
+    "word_count": 5892,
+    "themes": [
+      "Prevenient Grace",
+      "Justification & Faith"
+    ],
+    "summary": "He that spared not his own Son. Wesley defends free grace against absolute predestination, insisting that God’s saving grace is free in all and free for all.",
+    "occasion": "Preached at Bristol, in the year 1740",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.viii.ii.html"
+  },
+  {
+    "number": 129,
+    "title": "The Cause and Cure of Earthquakes",
+    "scripture": "Psalm 46:8",
+    "scripture_book": "Psalm",
+    "file": "sermons/129-the-cause-and-cure-of-earthquakes.md",
+    "word_count": 5665,
+    "themes": [
+      "Occasional and Historical Sermons"
+    ],
+    "summary": "Come, behold the works of the Lord, what desolations he hath made in the earth. This sermon treats earthquakes as divine judgments and calls hearers to repentance.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.viii.iii.html"
+  },
+  {
+    "number": 130,
+    "title": "National Sins and Miseries",
+    "scripture": "2 Samuel 24:17",
+    "scripture_book": "2 Samuel",
+    "file": "sermons/130-national-sins-and-miseries.md",
+    "word_count": 3658,
+    "themes": [
+      "Social Holiness & Stewardship",
+      "Occasional and Historical Sermons"
+    ],
+    "summary": "Lo, I have sinned, but these sheep, what have they done? Wesley considers national sins, public miseries, and the duty of repentance.",
+    "occasion": "Preached at St. Matthew’s, Bethnal-Green, on Sunday, November 12, 1775, for the benefit of the Widows and Orphans of the Soldiers who lately fell, near Boston, in New-England",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.viii.iv.html"
+  },
+  {
+    "number": 131,
+    "title": "The Late Work of God in North America",
+    "scripture": "Ezekiel 1:16",
+    "scripture_book": "Ezekiel",
+    "file": "sermons/131-the-late-work-of-god-in-north-america.md",
+    "word_count": 4334,
+    "themes": [
+      "Occasional and Historical Sermons"
+    ],
+    "summary": "A wheel in the middle of a wheel. Wesley interprets recent events in North America as intertwined workings of providence and calls for a religious reading of those events.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.viii.v.html"
+  },
+  {
+    "number": 132,
+    "title": "On Laying the Foundation of the New Chapel",
+    "scripture": "Numbers 23:23",
+    "scripture_book": "Numbers",
+    "file": "sermons/132-on-laying-the-foundation-of-the-new-chapel.md",
+    "word_count": 4783,
+    "themes": [
+      "Church, Ministry, and Worship",
+      "Occasional and Historical Sermons"
+    ],
+    "summary": "What hath God wrought! Preached at the laying of the City Road chapel foundation, Wesley recounts the rise of Methodism as a work of God.",
+    "occasion": "Preached on Monday, April 21, 1777",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.viii.vi.html"
+  },
+  {
+    "number": 133,
+    "title": "On the Death of the Rev. Mr. John Fletcher",
+    "scripture": "Psalm 37:37",
+    "scripture_book": "Psalm",
+    "file": "sermons/133-on-the-death-of-the-rev-mr-john-fletcher.md",
+    "word_count": 7921,
+    "themes": [
+      "Occasional and Historical Sermons"
+    ],
+    "summary": "Mark the perfect man, and behold the upright, for the end of that man is peace. Wesley describes the upright believer and applies the text to John Fletcher’s life and death.",
+    "occasion": "To the Reader: It was a consciousness of my own inability to describe in a manner worthy of the subject such a person as Mr. Fletcher, which was one great reason of my not writing this sooner. I judged only an Apelles was proper to paint an Alexander. But I at length submitted to importunity, and hastily put together some memorials of this great man; intending, if God permit, when I have more leisure and more materials, to write a fuller account of his life (London, Nov. 9, 1785, John Wesley). Preached on Occasion of the Death of the Rev. Mr. John Fletcher, Vicar of Madeley, Shropshire",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.viii.vii.html"
+  },
+  {
+    "number": 134,
+    "title": "True Christianity Defended",
+    "scripture": "Isaiah 1:21",
+    "scripture_book": "Isaiah",
+    "file": "sermons/134-true-christianity-defended.md",
+    "word_count": 4515,
+    "themes": [
+      "Occasional and Historical Sermons"
+    ],
+    "summary": "How is the faithful city become an harlot! Wesley defends true Christianity in doctrine and practice against the charge that Oxford Methodism was hypocrisy.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.ix.i.html"
+  },
+  {
+    "number": 135,
+    "title": "On Mourning for the Dead",
+    "scripture": "2 Samuel 12:23",
+    "scripture_book": "2 Samuel",
+    "file": "sermons/135-on-mourning-for-the-dead.md",
+    "word_count": 2334,
+    "themes": [
+      "Family, Education, and Pastoral Care"
+    ],
+    "summary": "Now he is dead, wherefore should I fast? Wesley treats mourning for the dead, distinguishing Christian grief from hopeless lament.",
+    "occasion": "Preached at Epworth, January 11, 1726, at the Funeral of John Griffith: A Hopeful Young Man.",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.ix.ii.html"
+  },
+  {
+    "number": 136,
+    "title": "On Corrupting the Word of God",
+    "scripture": "2 Corinthians 2:17",
+    "scripture_book": "2 Corinthians",
+    "file": "sermons/136-on-corrupting-the-word-of-god.md",
+    "word_count": 2322,
+    "themes": [
+      "Practical Holiness"
+    ],
+    "summary": "We are not as many, which corrupt the word of God. Wesley warns preachers against handling Scripture deceitfully and calls for sincerity in the ministry.",
+    "occasion": "Preached about the year 1728",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.ix.iii.html"
+  },
+  {
+    "number": 137,
+    "title": "On the Resurrection of the Dead",
+    "scripture": "1 Corinthians 15:35",
+    "scripture_book": "1 Corinthians",
+    "file": "sermons/137-on-the-resurrection-of-the-dead.md",
+    "word_count": 5062,
+    "themes": [
+      "Last Things"
+    ],
+    "summary": "How are the dead raised up, and with what body do they come? The sermon defends the resurrection of the body and describes the change from the natural body to the spiritual body.",
+    "occasion": "Written in the year 1732",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.ix.iv.html"
+  },
+  {
+    "number": 138,
+    "title": "On Grieving the Holy Spirit",
+    "scripture": "Ephesians 4:30",
+    "scripture_book": "Ephesians",
+    "file": "sermons/138-on-grieving-the-holy-spirit.md",
+    "word_count": 3110,
+    "themes": [
+      "Practical Holiness"
+    ],
+    "summary": "Grieve not the Holy Spirit of God. The sermon explains how the Spirit is grieved, which sins especially grieve him, and why believers must not do so.",
+    "occasion": "(Written in the year 1733)",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.ix.v.html"
+  },
+  {
+    "number": 139,
+    "title": "On Love",
+    "scripture": "1 Corinthians 13:3",
+    "scripture_book": "1 Corinthians",
+    "file": "sermons/139-on-love.md",
+    "word_count": 3202,
+    "themes": [
+      "Practical Holiness"
+    ],
+    "summary": "Though I give my body to be burned, and have not love, it profiteth me nothing. The sermon defines love and shows that no gift or sacrifice can replace it.",
+    "occasion": "Preached at Savannah, February 20, 1736",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.ix.vi.html"
+  },
+  {
+    "number": 140,
+    "title": "On Public Diversions",
+    "scripture": "Amos 3:6",
+    "scripture_book": "Amos",
+    "file": "sermons/140-on-public-diversions.md",
+    "word_count": 3696,
+    "themes": [
+      "Practical Holiness"
+    ],
+    "summary": "Shall there be evil in a city, and the Lord hath not done it? The sermon denounces public diversions as incompatible with the fear of God.",
+    "occasion": "",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.ix.vii.html"
+  },
+  {
+    "number": 141,
+    "title": "On the Holy Spirit",
+    "scripture": "2 Corinthians 3:17",
+    "scripture_book": "2 Corinthians",
+    "file": "sermons/141-on-the-holy-spirit.md",
+    "word_count": 5420,
+    "themes": [
+      "Practical Holiness"
+    ],
+    "summary": "Where the Spirit of the Lord is, there is liberty. The sermon treats the fall, the person of Christ, and the Spirit’s work of liberty from sin.",
+    "occasion": "Preached at St. Mary’s, Oxford, on Whitsunday, 1736.",
+    "source_url": "https://www.ccel.org/ccel/wesley/sermons.ix.viii.html"
+  }
+]
