@@ -1,0 +1,36 @@
+---
+Title: "Letter 567: To Miss Bolton"
+Author: John Wesley
+Letter: 567
+Recipient: Miss Bolton
+Date: March 28, 1785
+Edition: Thomas Jackson, The Works of the Rev. John Wesley, 3rd edition (1872), vol. 12
+Source URL: "http://iglesiapueblonuevo.es/pdf/library/WW_12.PDF"
+Public-Domain Basis: Wesley died in 1791; Jackson’s 1872 edition is pre-1931. Jackson’s editorial notes marked EDIT. are retained.
+---
+
+# Letter 567: To Miss Bolton
+
+M Y DEAR SISTER,                       WEDNESBURY, March 28, 1785.
+
+You are in danger of falling into both extremes; of making light of, as well
+as fainting under, His chastening. This you do whenever you look at any
+circumstance, without seeing the hand of God in it; without seeing at the
+same instant, This unkindness, this reproach, this returning evil for good,
+as well as this faintness, this weariness, this pain, is the cup which my
+Father hath given me. And shall I not drink it? Why does He give it me?
+Only for my profit, that I “may be a partaker of his holiness.”
+
+I have often found an aptness both in myself and others, to connect events
+that have no real relation to each other. So one says, “I am as sure this is
+the will of God, as that I am justified.” Another says, “God as surely
+spake this to my heart as ever he spoke to me at all.” This is an
+exceedingly dangerous way of thinking or speaking. We know not what it
+may lead us to. It may sap the very foundation of our religion. It may
+insensibly draw us into Deism or Atheism. My dear Nancy, my sister, my
+friend, beware of this! The grace of God is sufficient for you! And
+whatever clouds may interpose between, his banner over you is love. Look
+to yourself that you lose not the things that you have gained; but that you
+may receive a full reward.
+
+                                                                      Adieu!

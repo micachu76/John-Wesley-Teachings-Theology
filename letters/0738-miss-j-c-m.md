@@ -1,0 +1,37 @@
+---
+Title: "Letter 738: To Miss J. C. M"
+Author: John Wesley
+Letter: 738
+Recipient: Miss J. C. M
+Date: undated in source heading
+Edition: Thomas Jackson, The Works of the Rev. John Wesley, 3rd edition (1872), vol. 13
+Source URL: "http://iglesiapueblonuevo.es/pdf/library/WW_13.PDF"
+Public-Domain Basis: Wesley died in 1791; Jackson’s 1872 edition is pre-1931. Jackson’s editorial notes marked EDIT. are retained.
+---
+
+# Letter 738: To Miss J. C. M
+
+ALNWICK.
+
+SOMETIMES I have been afraid lest you should sustain loss for want of
+some reproach or disgrace. Your being young, and a woman of fortune, and
+not wanting in understanding, were circumstances which, according to the
+ordinary course of Providence, keep reproach at a distance. However, you
+shall not escape it, if our blessed Lord sees it to be the best means of
+purifying your soul. You shall have it just in due measure, and in due time;
+for He will withhold from you no manner of thing that is good. There is
+one with me here who seems as yet to be under a peculiar dispensation; —
+to be wholly screened from the reproach of Christ. There is something in
+the natural temper, the understanding, the person, and the behavior, of
+Lady M., which has hitherto prevented reproach; although she is much
+devoted to God, and in many things quite singular. But she is not careful
+about it; being willing, whenever He shall see it best, and in whatever
+measure He shall choose, to share the portion of her Lord. The knowledge
+of ourselves is true humility; and without this we cannot be freed from
+vanity; a desire of praise being inseparably connected with every degree of
+pride. Continual watchfulness is absolutely necessary, to hinder this from
+stealing in upon us. But as long as we steadily watch and pray, we shall
+not enter into temptation. It may, and will assault upon every side; But it
+cannot prevail.
+
+                               —————
