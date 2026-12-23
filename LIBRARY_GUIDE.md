@@ -11,6 +11,7 @@ This guide covers the public-domain John Wesley library. See [README.md](README.
 - [`journal/`](journal/INDEX.md) — Jackson’s 1872 Journal, Numbers I–XXI.
 - [`letters/`](letters/INDEX.md) — Jackson’s 1872 Letters, nos. 1–923.
 - [`heritage/`](heritage/INDEX.md) — Fletcher’s Checks, Watson’s Institutes, and Pope’s Compendium.
+- [`bible/bsb/`](bible/bsb/INDEX.md) — Complete public-domain Berean Standard Bible, 66 books.
 
 ## Suggested paths
 
@@ -18,6 +19,7 @@ This guide covers the public-domain John Wesley library. See [README.md](README.
 - **Experience:** Hymn Preface, hymns on repentance and full redemption, and the Journal around May 24, 1738.
 - **Controversy:** Fletcher’s *Checks*, with Wesley’s letters to Whitefield and Charles Wesley.
 - **Pastoral care:** The Letters index, especially the letters to women correspondents and to the American preachers.
+- **Scripture:** Read the [Berean Standard Bible](bible/bsb/INDEX.md) beside Wesley’s Notes, sermons, and the Scripture index.
 
 ## Verification
 
@@ -25,4 +27,5 @@ This guide covers the public-domain John Wesley library. See [README.md](README.
 python3 scripts/verify_corpus.py
 python3 scripts/verify_library_wave2.py
 python3 scripts/verify_library_wave3.py
+python3 scripts/verify_bsb.py
 ```

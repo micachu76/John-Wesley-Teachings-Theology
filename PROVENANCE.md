@@ -1,8 +1,8 @@
-# Provenance: Public-Domain Ledger for Waves 1–3
+# Provenance: Public-Domain Ledger for Waves 1–4
 
-This file documents every work in the library. Each text is an original work by John Wesley, or a classic pre-1931 orthodox Wesleyan work, printed in a pre-1931 edition or taken from a public-domain electronic transcription of such an edition. No Bicentennial Edition apparatus, modern copyrighted footnotes, or modern copyrighted Bible translations are included.
+This file documents every work in the library. Waves 1–3 are original works by John Wesley, or classic pre-1931 orthodox Wesleyan works, printed in a pre-1931 edition or taken from a public-domain electronic transcription of such an edition. Wave 4 is the complete Berean Standard Bible, dedicated to the public domain by its publisher. No Bicentennial Edition apparatus, modern copyrighted footnotes, or copyrighted Bible translations are included.
 
-US public-domain basis used throughout: works published before 1931 are in the public domain in the United States.
+US public-domain basis used for Waves 1–3: works published before 1931 are in the public domain in the United States. Wave 4 rests on the publisher’s public-domain dedication of April 30, 2023.
 
 ## Wave 1 — Sermons
 
@@ -38,6 +38,39 @@ Wave 1 also consulted Wesley Center Online and Wikisource for numbering and titl
 | Theological Institutes | Richard Watson | 1823–1829 | McClintock edition, preface dated 1850 | https://sermonindex.net/ebooks/t/theological-institutes-by-richard-watson.txt | Richard Watson died in 1833. The Institutes and the 1850 McClintock preface are pre-1931. |
 | A Compendium of Christian Theology, vols. 1–3 | William Burt Pope | 1875–1879 | Public-domain electronic text of the second-edition tradition | https://www.swartzentrover.com/cotor/E-Books/holiness/Compendium/A%20Compendium%20of%20Christian%20Theology%20-%20Volume%201.pdf | William Burt Pope died in 1903. The Compendium was published 1875–1879. Volumes 2 and 3 are the matching PDFs on the same host. |
 
+## Wave 4 — Public-Domain Scripture Reference
+
+| Work | Author | Original year | Edition year | Source URL | Public-domain basis |
+| --- | --- | --- | --- | --- | --- |
+| Berean Standard Bible (BSB), complete 66 books, 1,189 chapters, 31,102 verses | Berean Bible Translation Committee, produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, and OpenBible.com | 2016–2020; later printings through the 3rd printing | Official plain-text distribution current as of July 31, 2026; downloads page marked “Current, updated to 3rd Printing” | https://bereanbible.com/bsb.txt | Berean Bible dedicated the Berean Bible texts to the public domain on April 30, 2023. Official terms: “All uses are freely permitted.” Licensing is not required. See https://berean.bible/terms.htm and https://berean.bible/licensing.htm. |
+
+### BSB download record
+
+- Exact download URL: https://bereanbible.com/bsb.txt
+- Downloads index: https://berean.bible/downloads.htm
+- File last modified: Friday, 31 July 2026, 14:02:14 GMT
+- File size: 4,331,393 bytes
+- SHA-256: `2ac3af1de52d4e68261cba91d85c320b7eadc6560e830d99e591767b8ff5ca96`
+- Encoding: UTF-8 with BOM, CRLF line endings
+- Header dedication in the file: “This text of God's Word has been dedicated to the public domain.”
+- Companion official files consulted for edition identity, not copied into this library: https://bereanbible.com/bsb.xlsx and https://bereanbible.com/bsb_usfm.zip
+- Home page: https://bereanbible.com/
+- Public-domain pages: https://berean.bible/licensing.htm and https://berean.bible/terms.htm
+
+The official terms page states that the Berean Bible and Majority Bible texts were dedicated to the public domain on April 30, 2023, and that a December 1, 2026 clarification covers files offered for download on BereanBible.com and related Berean sites. Attribution is appreciated but not required. This library keeps the official BSB Scripture wording unchanged.
+
+### What Wave 4 includes
+
+- The complete official BSB verse text from `bsb.txt`: 66 books, 1,189 chapters, and 31,102 numbered verses.
+- Sixteen verse numbers that the official text file retains and leaves empty, following the critical text: Matthew 17:21; 18:11; 23:14; Mark 7:16; 9:44; 9:46; 11:26; 15:28; Luke 17:36; 23:17; John 5:4; Acts 8:37; 15:34; 24:7; 28:29; and Romans 16:24. Those numbers are preserved in the chapter files so the official numbering is not lost.
+- Psalm superscriptions as they appear in the official verse text.
+
+### What Wave 4 does not include
+
+- USFM footnotes, section headings, cross-references, italics markup, concordance files, topical indexes, book outlines, audio, and other study apparatus.
+- The Berean Literal Bible, Majority Standard Bible, Reader’s Bible, interlinear, and Greek New Testament.
+- Any copyrighted commentary or third-party notes.
+
 ## Skipped for provenance or OCR quality
 
 | Candidate | Reason skipped |
@@ -49,15 +82,15 @@ Wave 1 also consulted Wesley Center Online and Wikisource for numbering and titl
 | Nathanael Burwash, *Wesley’s Doctrinal Standards* (1881) | The work is pre-1931 and public domain, but the available full-text files on Archive.org are unusable OCR. Asbury ePLACE supplies a scan, not a clean transcription. Omitted under the quality gate. |
 | Archive.org OCR of Fletcher’s *Works*, Pope’s *Compendium*, and Watson’s *Institutes* | Those OCR dumps are garbled. Clean transcriptions were used instead. |
 | Hymns 526 onward, the 1830 Supplement, and the 1876 New Supplement | Outside Wesley’s 1780 Collection. |
-| Bicentennial Edition apparatus and modern Bible translations | Modern copyrighted scholarly editions. |
+| Bicentennial Edition apparatus and copyrighted Bible translations | Modern copyrighted scholarly editions. The public-domain Berean Standard Bible is included in Wave 4. |
 
 ## What was not included
 
 - The Abingdon/Oxford Bicentennial Edition and its modern introductions, footnotes, and critical apparatus.
-- Modern copyrighted Bible translations.
+- Copyrighted Bible translations. The Berean Standard Bible is included because its publisher dedicated it to the public domain.
 - CCEL staff summaries and other post-1930 editorial prose, except where a pre-1931 editor’s note is part of the Jackson text.
 - Later sequels and supplementary hymn collections that fall outside the requested works.
 
 ## Copyright confirmation
 
-Every included text was checked against a named pre-1931 edition or a public-domain electronic transcription of such an edition. No work in this library depends on a modern copyrighted scholarly edition. There are no known copyright or other IP conflicts in the Wave 1, Wave 2, or Wave 3 files.
+Every Wesley text was checked against a named pre-1931 edition or a public-domain electronic transcription of such an edition. The Berean Standard Bible was taken from Berean Bible’s official public-domain distribution. No work in this library depends on a modern copyrighted scholarly edition. There are no known copyright or other IP conflicts in the Wave 1, Wave 2, Wave 3, or Wave 4 files.

@@ -2,7 +2,7 @@
 
 All things John Wesley for teaching.
 
-This repository is a public-domain study library of historic Wesleyan theology. Every included text is Wesley’s own writing or a classic pre-1931 orthodox Wesleyan work, taken from a verifiable public-domain edition. Modern copyrighted editions, modern footnotes, and modern Bible translations are not included.
+This repository is a public-domain study library of historic Wesleyan theology. The Wesley corpus is Wesley’s own writing or a classic pre-1931 orthodox Wesleyan work, taken from a verifiable public-domain edition. Wave 4 adds the complete Berean Standard Bible, dedicated to the public domain on April 30, 2023. Modern copyrighted editions, modern footnotes, and copyrighted Bible translations are not included.
 
 ## Master guide
 
@@ -15,7 +15,8 @@ This repository is a public-domain study library of historic Wesleyan theology. 
 | Journal | Jackson 1872 Journal, Numbers I–XXI | [journal/INDEX.md](journal/INDEX.md) |
 | Letters | Jackson 1872 Letters, nos. 1–923 | [letters/INDEX.md](letters/INDEX.md) |
 | Heritage | Fletcher, Watson, and Pope | [heritage/INDEX.md](heritage/INDEX.md) |
-| Provenance | Copyright and public-domain ledger for Waves 1–3 | [PROVENANCE.md](PROVENANCE.md) |
+| Berean Standard Bible | Complete public-domain BSB: 66 books, 1,189 chapters, 31,102 verses | [bible/bsb/INDEX.md](bible/bsb/INDEX.md) |
+| Provenance | Copyright and public-domain ledger for Waves 1–4 | [PROVENANCE.md](PROVENANCE.md) |
 
 Also useful:
 
@@ -29,7 +30,7 @@ Also useful:
 1. Start with Wesley’s [sermon Preface](sermons/000-preface.md) and the Standard Sermons 1–44 in the [sermon index](index/SERMON_INDEX.md).
 2. Read the [hymn Preface](hymns/00-preface.md). Wesley calls the 1780 Collection “a little body of experimental and practical divinity.”
 3. Follow the [Journal index](journal/INDEX.md) for Oxford, Georgia, Aldersgate on May 24, 1738, and Bristol field preaching.
-4. Use the [Notes on the New Testament](nt-notes/INDEX.md) beside the sermons and hymns.
+4. Use the [Notes on the New Testament](nt-notes/INDEX.md) beside the sermons and hymns, with the [Berean Standard Bible](bible/bsb/INDEX.md) as the Scripture text.
 5. Read the [treatises](treatises/INDEX.md) for Methodist identity, discipline, and Christian perfection.
 6. Use the [letters](letters/INDEX.md) for pastoral theology, and [heritage](heritage/INDEX.md) for Fletcher, Watson, and Pope.
 
@@ -43,15 +44,16 @@ hymns/         1780 Collection arranged by Wesley’s parts and sections
 journal/       Journal extracts from Jackson’s 1872 edition
 letters/       Letters from Jackson’s 1872 edition
 heritage/      Classic pre-1931 Wesleyan theological commentary
+bible/bsb/     Complete public-domain Berean Standard Bible
 index/         Sermon catalog and scripture/theme indexes
 scripts/       Build and verification scripts
 ```
 
 ## Public-domain attribution
 
-The underlying works are in the public domain in the United States. Electronic sources include CCEL, Project Gutenberg, and pre-1931 print editions digitized for study. See [PROVENANCE.md](PROVENANCE.md) for the work-by-work ledger: author, original year, edition year, source URL, and US public-domain basis.
+The Wesley works are in the public domain in the United States. Electronic sources include CCEL, Project Gutenberg, and pre-1931 print editions digitized for study. The Berean Standard Bible is dedicated to the public domain by Berean Bible as of April 30, 2023. See [PROVENANCE.md](PROVENANCE.md) for the work-by-work ledger: author, original year, edition year, source URL, and public-domain basis.
 
-Later scholarly collections, such as the Bicentennial edition of Wesley’s works, are not included.
+Later scholarly collections, such as the Bicentennial edition of Wesley’s works, are not included. Copyrighted Bible translations are not included.
 
 ## Verification
 
@@ -59,4 +61,5 @@ Later scholarly collections, such as the Bicentennial edition of Wesley’s work
 python3 scripts/verify_corpus.py
 python3 scripts/verify_library_wave2.py
 python3 scripts/verify_library_wave3.py
+python3 scripts/verify_bsb.py
 ```
