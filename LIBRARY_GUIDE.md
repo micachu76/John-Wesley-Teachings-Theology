@@ -6,6 +6,7 @@ This guide covers the public-domain John Wesley library. See [README.md](README.
 
 - [`sermons/`](index/SERMON_INDEX.md) — 141 Jackson sermons and Wesley’s Preface.
 - [`nt-notes/`](nt-notes/INDEX.md) — Preface, 27 book introductions, and 260 chapter files.
+- [`ot-notes/`](ot-notes/INDEX.md) — Preface, 39 book introductions, and 929 chapter files.
 - [`treatises/`](treatises/INDEX.md) — Nine foundational doctrinal and practical works.
 - [`hymns/`](hymns/INDEX.md) — The 1780 Collection, Preface and hymns 1–525.
 - [`journal/`](journal/INDEX.md) — Jackson’s 1872 Journal, Numbers I–XXI.

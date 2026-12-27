@@ -1,4 +1,4 @@
-# Provenance: Public-Domain Ledger for Waves 1–4
+# Provenance: Public-Domain Ledger for Waves 1–5
 
 This file documents every work in the library. Waves 1–3 are original works by John Wesley, or classic pre-1931 orthodox Wesleyan works, printed in a pre-1931 edition or taken from a public-domain electronic transcription of such an edition. Wave 4 is the complete Berean Standard Bible, dedicated to the public domain by its publisher. No Bicentennial Edition apparatus, modern copyrighted footnotes, or copyrighted Bible translations are included.
 
@@ -71,6 +71,15 @@ The official terms page states that the Berean Bible and Majority Bible texts we
 - The Berean Literal Bible, Majority Standard Bible, Reader’s Bible, interlinear, and Greek New Testament.
 - Any copyrighted commentary or third-party notes.
 
+## Wave 5 — Old Testament Notes
+
+| Work | Author | Original year | Edition year | Source URL | US public-domain basis |
+| --- | --- | --- | --- | --- | --- |
+| Explanatory Notes Upon the Old Testament, Preface, 39 books / 929 chapters | John Wesley | 1765 | CCEL ThML electronic edition of the public-domain notes | https://www.ccel.org/ccel/wesley/notes.xml | Wesley died in 1791. CCEL marks the electronic edition Public Domain (DC.Rights: Public Domain). The 1765 work is prior to 1931. |
+| Notes on 2 Samuel 24 | John Wesley | 1765 | Bristol: William Pine, 1765, vol. 2, pp. 1072–1076 | https://archive.org/details/per_explanatory-notes-upon-the-old-testament_john-wesley-ma_1765_2 | The CCEL ThML omits this chapter. The notes were transcribed from the 1765 scan, checked against the page images. The 1765 edition is public domain. |
+
+The CCEL file `wesley/notes.xml` contains both the New Testament notes (already in `nt-notes/`) and the Old Testament notes. Wesley's notes are largely drawn from Matthew Henry, as Wesley explains in his Preface; the text included is Wesley's own published notes, not a modern edition. No modern commentary or modern editorial notes are included. In the CCEL ThML, the notes on Proverbs 11–30 sit inside the chapter 10 section; they are separated into their own chapter files without changing the wording.
+
 ## Skipped for provenance or OCR quality
 
 | Candidate | Reason skipped |
@@ -93,4 +102,4 @@ The official terms page states that the Berean Bible and Majority Bible texts we
 
 ## Copyright confirmation
 
-Every Wesley text was checked against a named pre-1931 edition or a public-domain electronic transcription of such an edition. The Berean Standard Bible was taken from Berean Bible’s official public-domain distribution. No work in this library depends on a modern copyrighted scholarly edition. There are no known copyright or other IP conflicts in the Wave 1, Wave 2, Wave 3, or Wave 4 files.
+Every Wesley text was checked against a named pre-1931 edition or a public-domain electronic transcription of such an edition. The Berean Standard Bible was taken from Berean Bible’s official public-domain distribution. No work in this library depends on a modern copyrighted scholarly edition. There are no known copyright or other IP conflicts in the Wave 1, Wave 2, Wave 3, Wave 4, or Wave 5 files.

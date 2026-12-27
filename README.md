@@ -10,13 +10,14 @@ This repository is a public-domain study library of historic Wesleyan theology. 
 | --- | --- | --- |
 | Sermons | 141 sermons from the 1872 Jackson edition, plus Wesley’s Preface | [index/SERMON_INDEX.md](index/SERMON_INDEX.md) |
 | New Testament Notes | Preface, 27 book introductions, and 260 chapter files | [nt-notes/INDEX.md](nt-notes/INDEX.md) |
+| Old Testament Notes | Preface, 39 book introductions, and 929 chapter files | [ot-notes/INDEX.md](ot-notes/INDEX.md) |
 | Treatises | Nine core doctrinal and practical works | [treatises/INDEX.md](treatises/INDEX.md) |
 | Hymns | 1780 *Collection of Hymns*, Preface and hymns 1–525 | [hymns/INDEX.md](hymns/INDEX.md) |
 | Journal | Jackson 1872 Journal, Numbers I–XXI | [journal/INDEX.md](journal/INDEX.md) |
 | Letters | Jackson 1872 Letters, nos. 1–923 | [letters/INDEX.md](letters/INDEX.md) |
 | Heritage | Fletcher, Watson, and Pope | [heritage/INDEX.md](heritage/INDEX.md) |
 | Berean Standard Bible | Complete public-domain BSB: 66 books, 1,189 chapters, 31,102 verses | [bible/bsb/INDEX.md](bible/bsb/INDEX.md) |
-| Provenance | Copyright and public-domain ledger for Waves 1–4 | [PROVENANCE.md](PROVENANCE.md) |
+| Provenance | Copyright and public-domain ledger for Waves 1–5 | [PROVENANCE.md](PROVENANCE.md) |
 
 Also useful:
 
@@ -30,7 +31,7 @@ Also useful:
 1. Start with Wesley’s [sermon Preface](sermons/000-preface.md) and the Standard Sermons 1–44 in the [sermon index](index/SERMON_INDEX.md).
 2. Read the [hymn Preface](hymns/00-preface.md). Wesley calls the 1780 Collection “a little body of experimental and practical divinity.”
 3. Follow the [Journal index](journal/INDEX.md) for Oxford, Georgia, Aldersgate on May 24, 1738, and Bristol field preaching.
-4. Use the [Notes on the New Testament](nt-notes/INDEX.md) beside the sermons and hymns, with the [Berean Standard Bible](bible/bsb/INDEX.md) as the Scripture text.
+4. Use the [Notes on the Old Testament](ot-notes/INDEX.md) and the [Notes on the New Testament](nt-notes/INDEX.md) beside the sermons and hymns, with the [Berean Standard Bible](bible/bsb/INDEX.md) as the Scripture text.
 5. Read the [treatises](treatises/INDEX.md) for Methodist identity, discipline, and Christian perfection.
 6. Use the [letters](letters/INDEX.md) for pastoral theology, and [heritage](heritage/INDEX.md) for Fletcher, Watson, and Pope.
 
@@ -39,6 +40,7 @@ Also useful:
 ```
 sermons/       Jackson sermons 001–141 and the Preface
 nt-notes/      Explanatory Notes Upon the New Testament
+ot-notes/      Explanatory Notes Upon the Old Testament
 treatises/     Core doctrinal and practical treatises
 hymns/         1780 Collection arranged by Wesley’s parts and sections
 journal/       Journal extracts from Jackson’s 1872 edition
