@@ -7,11 +7,11 @@
 | Item | Value |
 |---|---|
 | Chapters in the Bible | 1,189 (OT 929 + NT 260) |
-| Chapters completed | **90** (Genesis 1–50; Exodus 1–40) |
-| Percent complete | 7.6% |
-| Last chapter completed | Exodus 40 |
-| **Next chapter queued (Phase 3)** | **Leviticus 1** |
-| Last updated | December 27, 2026 (ET) |
+| Chapters completed | **117** (Genesis 1–50; Exodus 1–40; Leviticus 1–27) |
+| Percent complete | 9.8% |
+| Last chapter completed | Leviticus 27 |
+| **Next chapter queued (Phase 4)** | **Numbers 1** |
+| Last updated | December 28, 2026 (ET) |
 
 ## Old Testament (39 books, 929 chapters)
 
@@ -19,7 +19,7 @@
 |---|---|---|---|---|
 | 1 | Genesis | 50 | 1–50 | ✅ Complete |
 | 2 | Exodus | 40 | 1–40 | ✅ Complete |
-| 3 | Leviticus | 27 | — | ⬜ Not started |
+| 3 | Leviticus | 27 | 1–27 | ✅ Complete |
 | 4 | Numbers | 36 | — | ⬜ Not started |
 | 5 | Deuteronomy | 34 | — | ⬜ Not started |
 | 6 | Joshua | 24 | — | ⬜ Not started |
@@ -93,6 +93,7 @@
 
 - **2026-12-22 — Phase 1.** Confirmed HCSB access online (BibleGateway and BibleHub both returned HTTP 200). Read Genesis 1–50 sequentially in the HCSB, chapter by chapter. Wrote the book overview and chapter notes in `01-genesis/`. Cross-checked key Wesleyan points against Wesley's *Explanatory Notes* on Genesis (BibleHub) and Sermons 5, 44, and 45 (CCEL). Next: Exodus 1.
 - **2026-12-27 — Phase 2.** Read Exodus 1–40 sequentially in the HCSB online (BibleGateway), chapter by chapter. Wrote the book overview and chapter notes in `02-exodus/`. Theological sources limited to the GMC BDD ¶102, the GMC Articles of Faith (2026), and Wesley's Sermons and NT Notes in the repository. Next: Leviticus 1.
+- **2026-12-28 — Phase 3.** Read Leviticus 1–27 sequentially in the HCSB online (BibleGateway), chapter by chapter. Wrote the book overview and chapter notes in `03-leviticus/`. Theological sources limited to the GMC BDD ¶102, the GMC Articles of Faith (2026), and Wesley's writings in the repository, drawing directly on his *Explanatory Notes upon the Old Testament* on Leviticus (`ot-notes/03-leviticus/`), with Sermon 65, the NT Notes, hymns, Journal, and letters. Next: Numbers 1.
 
 ## Study files
 
@@ -106,10 +107,16 @@
 - `02-exodus/chapters-13-18.md`: from Egypt to Sinai
 - `02-exodus/chapters-19-24.md`: covenant and law at Sinai
 - `02-exodus/chapters-25-40.md`: tabernacle, golden calf, renewal, and glory
+- `03-leviticus/README.md`: book overview (structure, theological arcs, OT→NT connections, Wesleyan themes)
+- `03-leviticus/chapters-01-07.md`: the five offerings and the priestly instructions
+- `03-leviticus/chapters-08-10.md`: ordination, the first ministry, Nadab and Abihu
+- `03-leviticus/chapters-11-16.md`: clean and unclean, purification, and the Day of Atonement
+- `03-leviticus/chapters-17-22.md`: the Holiness Code
+- `03-leviticus/chapters-23-27.md`: festivals, lamp and bread, Jubilee, blessings and curses, vows
 
 ## Source note
 
-The Phase 1 Genesis notes (December 22) cite Wesley's *Explanatory Notes* on Genesis, which were consulted online because they are not in the repository. Under Micah's December 25 source rule, Phase 2 onward draws only on the GMC BDD and Articles of Faith, Wesley's writings in the repository, and HCSB/CSB Scripture.
+The Phase 1 Genesis notes (December 22) cite Wesley's *Explanatory Notes* on Genesis, which were consulted online because they are not in the repository. Under Micah's December 25 source rule, Phase 2 onward draws only on the GMC BDD and Articles of Faith, Wesley's writings in the repository, and HCSB/CSB Scripture. From Phase 3, Wesley's *Explanatory Notes upon the Old Testament* (1765) are available in the repository under `ot-notes/` and are used directly.
 
 ## Copyright note
 
