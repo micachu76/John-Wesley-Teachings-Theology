@@ -103,3 +103,7 @@ The CCEL file `wesley/notes.xml` contains both the New Testament notes (already 
 ## Copyright confirmation
 
 Every Wesley text was checked against a named pre-1931 edition or a public-domain electronic transcription of such an edition. The Berean Standard Bible was taken from Berean Bible’s official public-domain distribution. No work in this library depends on a modern copyrighted scholarly edition. There are no known copyright or other IP conflicts in the Wave 1, Wave 2, Wave 3, Wave 4, or Wave 5 files.
+
+## Dead Sea Scrolls (open license, not public domain)
+
+Added December 29, 2026. [`dead-sea-scrolls/`](dead-sea-scrolls/README.md) holds 1,129 original-language transcriptions from Qumran-Digital: Text und Lexikon (DFG project 465277421, Niedersächsische Akademie der Wissenschaften zu Göttingen), data version 2026-10-06. The license is CC BY-SA 4.0, stated on every transcription in the source. Attribution is required, and adaptations must stay under CC BY-SA 4.0. The file-by-file ledger, the changes made, and the copyrighted editions that were not included are in [dead-sea-scrolls/PROVENANCE.md](dead-sea-scrolls/PROVENANCE.md).

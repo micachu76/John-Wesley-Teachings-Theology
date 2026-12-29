@@ -13,6 +13,7 @@ This guide covers the public-domain John Wesley library. See [README.md](README.
 - [`letters/`](letters/INDEX.md) — Jackson’s 1872 Letters, nos. 1–923.
 - [`heritage/`](heritage/INDEX.md) — Fletcher’s Checks, Watson’s Institutes, and Pope’s Compendium.
 - [`bible/bsb/`](bible/bsb/INDEX.md) — Complete public-domain Berean Standard Bible, 66 books.
+- [`dead-sea-scrolls/`](dead-sea-scrolls/README.md) — 1,129 Dead Sea Scrolls and related Judean Desert transcriptions in Hebrew and Aramaic, from Qumran-Digital under CC BY-SA 4.0.
 
 ## Suggested paths
 

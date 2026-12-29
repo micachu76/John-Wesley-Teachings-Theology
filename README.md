@@ -17,6 +17,7 @@ This repository is a public-domain study library of historic Wesleyan theology. 
 | Letters | Jackson 1872 Letters, nos. 1–923 | [letters/INDEX.md](letters/INDEX.md) |
 | Heritage | Fletcher, Watson, and Pope | [heritage/INDEX.md](heritage/INDEX.md) |
 | Berean Standard Bible | Complete public-domain BSB: 66 books, 1,189 chapters, 31,102 verses | [bible/bsb/INDEX.md](bible/bsb/INDEX.md) |
+| Dead Sea Scrolls | 1,129 Hebrew and Aramaic transcriptions from Qumran-Digital, CC BY-SA 4.0 (not Wesley’s writings) | [dead-sea-scrolls/README.md](dead-sea-scrolls/README.md) |
 | Provenance | Copyright and public-domain ledger for Waves 1–5 | [PROVENANCE.md](PROVENANCE.md) |
 
 Also useful:
@@ -47,6 +48,7 @@ journal/       Journal extracts from Jackson’s 1872 edition
 letters/       Letters from Jackson’s 1872 edition
 heritage/      Classic pre-1931 Wesleyan theological commentary
 bible/bsb/     Complete public-domain Berean Standard Bible
+dead-sea-scrolls/  Dead Sea Scrolls transcriptions, CC BY-SA 4.0
 index/         Sermon catalog and scripture/theme indexes
 scripts/       Build and verification scripts
 ```
@@ -56,6 +58,8 @@ scripts/       Build and verification scripts
 The Wesley works are in the public domain in the United States. Electronic sources include CCEL, Project Gutenberg, and pre-1931 print editions digitized for study. The Berean Standard Bible is dedicated to the public domain by Berean Bible as of April 30, 2023. See [PROVENANCE.md](PROVENANCE.md) for the work-by-work ledger: author, original year, edition year, source URL, and public-domain basis.
 
 Later scholarly collections, such as the Bicentennial edition of Wesley’s works, are not included. Copyrighted Bible translations are not included.
+
+The Dead Sea Scrolls folder is an exception to the public-domain rule only in license type: those transcriptions are openly licensed under CC BY-SA 4.0, which allows redistribution with attribution and share-alike. They are ancient manuscripts, not Wesley texts. See [dead-sea-scrolls/PROVENANCE.md](dead-sea-scrolls/PROVENANCE.md).
 
 ## Verification
 
