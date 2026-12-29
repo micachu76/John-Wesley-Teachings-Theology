@@ -14,6 +14,7 @@ This guide covers the public-domain John Wesley library. See [README.md](README.
 - [`heritage/`](heritage/INDEX.md) — Fletcher’s Checks, Watson’s Institutes, and Pope’s Compendium.
 - [`bible/bsb/`](bible/bsb/INDEX.md) — Complete public-domain Berean Standard Bible, 66 books.
 - [`dead-sea-scrolls/`](dead-sea-scrolls/README.md) — 1,129 Dead Sea Scrolls and related Judean Desert transcriptions in Hebrew and Aramaic, from Qumran-Digital under CC BY-SA 4.0.
+- [`greek-nt/`](greek-nt/README.md) — Eight Greek New Testament editions in the original Greek: Textus Receptus (Stephanus 1550 and Scrivener 1894), Westcott-Hort 1881, Tischendorf 8th, Nestle 1904, Antoniades 1904, Robinson-Pierpont, and SBLGNT.
 
 ## Suggested paths
 

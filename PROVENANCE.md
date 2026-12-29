@@ -107,3 +107,7 @@ Every Wesley text was checked against a named pre-1931 edition or a public-domai
 ## Dead Sea Scrolls (open license, not public domain)
 
 Added December 29, 2026. [`dead-sea-scrolls/`](dead-sea-scrolls/README.md) holds 1,129 original-language transcriptions from Qumran-Digital: Text und Lexikon (DFG project 465277421, Niedersächsische Akademie der Wissenschaften zu Göttingen), data version 2026-10-06. The license is CC BY-SA 4.0, stated on every transcription in the source. Attribution is required, and adaptations must stay under CC BY-SA 4.0. The file-by-file ledger, the changes made, and the copyrighted editions that were not included are in [dead-sea-scrolls/PROVENANCE.md](dead-sea-scrolls/PROVENANCE.md).
+
+## Greek New Testament (public domain and open licenses)
+
+Added December 29, 2026. [`greek-nt/`](greek-nt/README.md) holds eight Greek editions of the New Testament: Textus Receptus Stephanus 1550 (CC0), Textus Receptus Scrivener 1894 (data released without limitation on use), Westcott-Hort 1881 (CC BY-SA 3.0 US), Tischendorf 8th edition (public domain), Nestle 1904 (public domain), Antoniades Patriarchal 1904 (public domain), Robinson-Pierpont Byzantine Textform (public domain/CC0), and SBLGNT 2010 (CC BY 4.0). The Textus Receptus is the Greek tradition behind the KJV and Wesley’s 1755 *Explanatory Notes Upon the New Testament*. Sources, licenses, changes, and the editions not included (NA28, UBS5, Tregelles under CC BY-NC-SA, and non-commercial CrossWire modules) are in [greek-nt/PROVENANCE.md](greek-nt/PROVENANCE.md).
